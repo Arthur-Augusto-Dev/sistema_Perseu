@@ -1,0 +1,5869 @@
+{
+ "questoes": [
+  {
+   "id": "ci-uni-pluri",
+   "tipo": "multipla_escolha",
+   "disciplina": "Ciências",
+   "assunto": "Células e teoria celular",
+   "variacoes": [
+    {
+     "enunciado": "Um ser vivo formado por apenas uma célula, como o protozoário Paramecium, é classificado como:",
+     "alternativas": [
+      "Unicelular",
+      "Pluricelular",
+      "Órgão",
+      "Tecido"
+     ],
+     "correta": 0,
+     "explicacao": "Seres formados por apenas uma célula são unicelulares. Os formados por duas ou mais células são pluricelulares (ou multicelulares), como o ser humano."
+    },
+    {
+     "enunciado": "O sapo-ponta-de-flecha e os seres humanos são seres vivos pluricelulares. O que isso significa?",
+     "alternativas": [
+      "São formados por duas ou mais células",
+      "São formados por uma única célula",
+      "Não possuem células",
+      "Só podem ser vistos no microscópio"
+     ],
+     "correta": 0,
+     "explicacao": "Pluricelular (ou multicelular) é o ser vivo formado por duas ou mais células. Os seres humanos têm trilhões de células."
+    },
+    {
+     "enunciado": "Por que os organismos unicelulares geralmente só podem ser observados com o auxílio de um microscópio?",
+     "alternativas": [
+      "Porque as células são muito pequenas",
+      "Porque vivem apenas no escuro",
+      "Porque não têm material hereditário",
+      "Porque são formados por trilhões de células"
+     ],
+     "correta": 0,
+     "explicacao": "As células são muito pequenas. Um organismo de uma só célula normalmente não pode ser visto a olho nu."
+    }
+   ]
+  },
+  {
+   "id": "ci-descoberta-celula",
+   "tipo": "multipla_escolha",
+   "disciplina": "Ciências",
+   "assunto": "Células e teoria celular",
+   "variacoes": [
+    {
+     "enunciado": "Em 1663, o cientista inglês Robert Hooke observou fatias finas de cortiça no microscópio. O que ele viu e chamou de células?",
+     "alternativas": [
+      "Pequenos espaços vazios, como compartimentos",
+      "Bactérias vivas",
+      "Glóbulos vermelhos",
+      "Gotas de água"
+     ],
+     "correta": 0,
+     "explicacao": "Hooke viu um grande número de espaços vazios na cortiça e os chamou de células."
+    },
+    {
+     "enunciado": "Quem usou o microscópio para observar a cortiça e chamou o que viu de células, em 1663?",
+     "alternativas": [
+      "Matthias Schleiden",
+      "Robert Hooke",
+      "Theodor Schwann",
+      "Kikunae Ikeda"
+     ],
+     "correta": 1,
+     "explicacao": "Foi o cientista inglês Robert Hooke. Schleiden e Schwann, alemães, propuseram depois a teoria celular."
+    },
+    {
+     "enunciado": "Qual instrumento permitiu que Hooke observasse as células da cortiça?",
+     "alternativas": [
+      "Telescópio",
+      "Termômetro",
+      "Microscópio",
+      "Balança"
+     ],
+     "correta": 2,
+     "explicacao": "As células só puderam ser vistas depois do desenvolvimento de aparelhos como o microscópio, que permitem enxergar estruturas muito pequenas."
+    }
+   ]
+  },
+  {
+   "id": "ci-teoria-celular",
+   "tipo": "multipla_escolha",
+   "disciplina": "Ciências",
+   "assunto": "Células e teoria celular",
+   "variacoes": [
+    {
+     "enunciado": "O que afirma a teoria celular, proposta por Schleiden e Schwann?",
+     "alternativas": [
+      "Todo ser vivo é composto de células",
+      "Apenas os animais são formados por células",
+      "As células não participam das atividades da vida",
+      "Os seres vivos são formados só por tecidos"
+     ],
+     "correta": 0,
+     "explicacao": "A teoria celular afirma que todo ser vivo é composto de células e que elas são as unidades funcionais dos seres vivos."
+    },
+    {
+     "enunciado": "Dois cientistas alemães propuseram a teoria celular. Quais?",
+     "alternativas": [
+      "Robert Hooke e Kikunae Ikeda",
+      "Matthias Schleiden e Theodor Schwann",
+      "Matthias Schleiden e Robert Hooke",
+      "Theodor Schwann e Kikunae Ikeda"
+     ],
+     "correta": 1,
+     "explicacao": "A teoria celular foi proposta pelos alemães Matthias Schleiden e Theodor Schwann."
+    },
+    {
+     "enunciado": "Segundo a teoria celular, onde ocorrem as atividades que caracterizam a vida, como o metabolismo?",
+     "alternativas": [
+      "Somente no cérebro",
+      "Somente nos ossos",
+      "Fora do corpo dos seres vivos",
+      "Nas células"
+     ],
+     "correta": 3,
+     "explicacao": "As atividades da vida acontecem nas células, por isso elas são chamadas de unidades funcionais dos seres vivos."
+    }
+   ]
+  },
+  {
+   "id": "ci-estrutura-celula",
+   "tipo": "relacao",
+   "disciplina": "Ciências",
+   "assunto": "Células e teoria celular",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada estrutura da célula (Coluna A) com a sua função ou característica (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Membrana plasmática",
+      "Material hereditário (DNA)",
+      "Citoplasma"
+     ],
+     "colunaB": [
+      "material gelatinoso, formado principalmente por água, com organelas",
+      "envolve a célula e controla a entrada e a saída de substâncias",
+      "é transmitido aos descendentes e, nas células animais e vegetais, fica no núcleo"
+     ],
+     "alternativas": [
+      "1-B, 2-C, 3-A",
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-A, 3-C"
+     ],
+     "correta": 0,
+     "explicacao": "A membrana plasmática envolve a célula e controla o que entra e sai (B). O DNA é o material hereditário, que fica no núcleo (C). O citoplasma é gelatinoso e contém as organelas (A)."
+    },
+    {
+     "enunciado": "Relacione cada descrição (Coluna A) com a estrutura da célula (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Envolve a célula e controla o que entra e sai",
+      "Guarda o DNA nas células animais e vegetais",
+      "Material gelatinoso onde ficam as organelas"
+     ],
+     "colunaB": [
+      "Citoplasma",
+      "Núcleo",
+      "Membrana plasmática"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A",
+      "1-B, 2-C, 3-A"
+     ],
+     "correta": 2,
+     "explicacao": "Quem envolve a célula é a membrana plasmática (C). O DNA fica no núcleo (B). As organelas ficam no citoplasma (A)."
+    },
+    {
+     "enunciado": "Relacione cada estrutura (Coluna A) com a sua função (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Núcleo",
+      "Citoplasma",
+      "Membrana plasmática"
+     ],
+     "colunaB": [
+      "fica entre o núcleo e a membrana e contém as organelas",
+      "contém o material hereditário",
+      "envolve a célula"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-A, 3-C"
+     ],
+     "correta": 3,
+     "explicacao": "O núcleo contém o material hereditário (B). O citoplasma fica entre o núcleo e a membrana e tem as organelas (A). A membrana plasmática envolve a célula (C)."
+    }
+   ]
+  },
+  {
+   "id": "ci-parede-celular",
+   "tipo": "multipla_escolha",
+   "disciplina": "Ciências",
+   "assunto": "Células e teoria celular",
+   "variacoes": [
+    {
+     "enunciado": "Qual estrutura existe nas células das plantas, mas não nas células animais, e dá rigidez a elas?",
+     "alternativas": [
+      "Parede celular",
+      "Núcleo",
+      "Membrana plasmática",
+      "Citoplasma"
+     ],
+     "correta": 0,
+     "explicacao": "A parede celular é uma estrutura formada por celulose, que dá rigidez às células vegetais. Células animais não têm parede celular."
+    },
+    {
+     "enunciado": "De qual material é formada a parede celular das células vegetais?",
+     "alternativas": [
+      "Peptidoglicano",
+      "Celulose",
+      "Cortiça",
+      "DNA"
+     ],
+     "correta": 1,
+     "explicacao": "Nas plantas, a parede celular é feita de celulose. O peptidoglicano forma a parede de algumas bactérias."
+    },
+    {
+     "enunciado": "Qual das alternativas traz uma diferença entre a célula vegetal e a célula animal?",
+     "alternativas": [
+      "A célula animal tem núcleo; a vegetal não",
+      "Só a célula vegetal tem membrana plasmática",
+      "A célula vegetal tem parede celular; a animal não",
+      "Só a célula animal tem citoplasma"
+     ],
+     "correta": 2,
+     "explicacao": "As duas têm núcleo, membrana plasmática e citoplasma. A parede celular aparece nas plantas (e em algumas bactérias), mas não nos animais."
+    }
+   ]
+  },
+  {
+   "id": "ci-tecidos",
+   "tipo": "multipla_escolha",
+   "disciplina": "Ciências",
+   "assunto": "Níveis de organização",
+   "variacoes": [
+    {
+     "enunciado": "Como se chama um grupo de células com estruturas e funções semelhantes, que ficam agrupadas?",
+     "alternativas": [
+      "Tecido",
+      "Órgão",
+      "Organela",
+      "Núcleo"
+     ],
+     "correta": 0,
+     "explicacao": "Na maioria dos seres pluricelulares, células semelhantes se agrupam formando tecidos."
+    },
+    {
+     "enunciado": "Os músculos humanos são um tipo de tecido. Por quê?",
+     "alternativas": [
+      "Porque são formados por uma única célula gigante",
+      "Porque são formados apenas por ossos",
+      "Porque são formados por células especializadas semelhantes, que causam contração e relaxamento",
+      "Porque são cheios de líquido sinovial"
+     ],
+     "correta": 2,
+     "explicacao": "O tecido muscular é formado por células especializadas que causam a contração e o relaxamento dos músculos."
+    },
+    {
+     "enunciado": "As células do cérebro, dos músculos e da pele são diferentes, apesar de terem o mesmo material hereditário. A que se deve essa diferença?",
+     "alternativas": [
+      "Cada parte do corpo tem um DNA diferente",
+      "À função que cada tipo de célula desempenha no corpo",
+      "Ao tamanho do corpo",
+      "À idade da pessoa"
+     ],
+     "correta": 1,
+     "explicacao": "Um ser pluricelular tem vários tipos de célula. As diferenças estão relacionadas com a função que cada uma desempenha."
+    }
+   ]
+  },
+  {
+   "id": "ci-encefalo",
+   "tipo": "relacao",
+   "disciplina": "Ciências",
+   "assunto": "Sistema nervoso",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada parte do encéfalo (Coluna A) com a sua função (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Cérebro",
+      "Cerebelo",
+      "Tronco encefálico"
+     ],
+     "colunaB": [
+      "coordena atividades involuntárias, como respiração, tosse e batimentos cardíacos",
+      "ajuda a coordenar o movimento dos músculos e controla equilíbrio e postura",
+      "memória, inteligência e consciência"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-B, 3-A",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B"
+     ],
+     "correta": 1,
+     "explicacao": "O cérebro cuida da memória, inteligência e consciência (C). O cerebelo ajuda no movimento, equilíbrio e postura (B). O tronco encefálico coordena atividades involuntárias (A)."
+    },
+    {
+     "enunciado": "Relacione cada função (Coluna A) com a parte do encéfalo (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Coordena respiração e batimentos cardíacos",
+      "Memória, inteligência e consciência",
+      "Controla o equilíbrio e a postura do corpo"
+     ],
+     "colunaB": [
+      "Tronco encefálico",
+      "Cerebelo",
+      "Cérebro"
+     ],
+     "alternativas": [
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A",
+      "1-A, 2-B, 3-C",
+      "1-A, 2-C, 3-B"
+     ],
+     "correta": 3,
+     "explicacao": "Respiração e batimentos: tronco encefálico (A). Memória e consciência: cérebro (C). Equilíbrio e postura: cerebelo (B)."
+    },
+    {
+     "enunciado": "Relacione cada parte do encéfalo (Coluna A) com a sua função (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Tronco encefálico",
+      "Cérebro",
+      "Cerebelo"
+     ],
+     "colunaB": [
+      "memória, inteligência e consciência",
+      "equilíbrio e postura do corpo",
+      "respiração, tosse e batimentos cardíacos"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 2,
+     "explicacao": "Tronco encefálico: respiração, tosse e batimentos (C). Cérebro: memória e consciência (A). Cerebelo: equilíbrio e postura (B)."
+    }
+   ]
+  },
+  {
+   "id": "ci-neuronio",
+   "tipo": "relacao",
+   "disciplina": "Ciências",
+   "assunto": "Neurônios e sinapses",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada parte do neurônio (Coluna A) com a sua função (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Dendritos",
+      "Corpo celular",
+      "Axônio"
+     ],
+     "colunaB": [
+      "contém o núcleo e a maior parte do citoplasma",
+      "prolongamento que transmite o impulso nervoso vindo do corpo celular",
+      "prolongamentos que atuam como receptores de sinais"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 1,
+     "explicacao": "Os dendritos recebem sinais (C). O corpo celular tem o núcleo e quase todo o citoplasma (A). O axônio transmite o impulso nervoso (B)."
+    },
+    {
+     "enunciado": "Relacione cada função (Coluna A) com a parte do neurônio (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Recebe sinais (receptor)",
+      "Contém o núcleo",
+      "Transmite o impulso nervoso"
+     ],
+     "colunaB": [
+      "Axônio",
+      "Corpo celular",
+      "Dendritos"
+     ],
+     "alternativas": [
+      "1-C, 2-A, 3-B",
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 3,
+     "explicacao": "Receber sinais é função dos dendritos (C). O núcleo fica no corpo celular (B). Transmitir o impulso é função do axônio (A)."
+    },
+    {
+     "enunciado": "Relacione cada parte do neurônio (Coluna A) com a sua função (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Axônio",
+      "Dendritos",
+      "Corpo celular"
+     ],
+     "colunaB": [
+      "recebem sinais",
+      "transmite o impulso nervoso",
+      "onde fica o núcleo"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-A, 3-C",
+      "1-B, 2-C, 3-A"
+     ],
+     "correta": 2,
+     "explicacao": "O axônio transmite o impulso (B). Os dendritos recebem sinais (A). O núcleo fica no corpo celular (C)."
+    }
+   ]
+  },
+  {
+   "id": "ci-impulso",
+   "tipo": "multipla_escolha",
+   "disciplina": "Ciências",
+   "assunto": "Neurônios e sinapses",
+   "variacoes": [
+    {
+     "enunciado": "Em um neurônio, o impulso nervoso percorre sempre em qual sentido?",
+     "alternativas": [
+      "Dos dendritos para o corpo celular e deste para o axônio",
+      "Do axônio para o corpo celular e deste para os dendritos",
+      "Somente do corpo celular para o músculo",
+      "Em qualquer sentido, ao acaso"
+     ],
+     "correta": 0,
+     "explicacao": "O impulso nervoso sempre segue o mesmo sentido: dendritos, corpo celular e axônio."
+    },
+    {
+     "enunciado": "O impulso nervoso é um sinal de que tipo, transmitido de neurônio para neurônio?",
+     "alternativas": [
+      "Sonoro",
+      "Luminoso",
+      "Elétrico",
+      "Térmico"
+     ],
+     "correta": 2,
+     "explicacao": "O impulso nervoso é um sinal elétrico transmitido de neurônio para neurônio."
+    },
+    {
+     "enunciado": "O axônio de um neurônio transmite o impulso nervoso para qual parte de outro neurônio?",
+     "alternativas": [
+      "Para o axônio",
+      "Para o núcleo",
+      "Para o gliócito",
+      "Para os dendritos"
+     ],
+     "correta": 3,
+     "explicacao": "O axônio de um neurônio transmite o impulso para os dendritos de outro neurônio, até que a informação seja processada no encéfalo ou na medula espinal."
+    }
+   ]
+  },
+  {
+   "id": "ci-sinapse",
+   "tipo": "multipla_escolha",
+   "disciplina": "Ciências",
+   "assunto": "Neurônios e sinapses",
+   "variacoes": [
+    {
+     "enunciado": "Como se chama o espaço microscópico entre o axônio de um neurônio e a célula vizinha, por onde o impulso nervoso é transmitido?",
+     "alternativas": [
+      "Sinapse",
+      "Retina",
+      "Cóclea",
+      "Papila"
+     ],
+     "correta": 0,
+     "explicacao": "A sinapse é o espaço entre o axônio e a célula vizinha. É por ela que o impulso nervoso é transmitido."
+    },
+    {
+     "enunciado": "Quando o impulso nervoso chega ao fim do axônio, são liberadas substâncias químicas nas sinapses. Qual é o nome delas?",
+     "alternativas": [
+      "Celulose",
+      "Neurotransmissores",
+      "Peptidoglicano",
+      "Glóbulos vermelhos"
+     ],
+     "correta": 1,
+     "explicacao": "Essas substâncias são os neurotransmissores."
+    },
+    {
+     "enunciado": "Qual é a função dos neurotransmissores?",
+     "alternativas": [
+      "Proteger o encéfalo",
+      "Dar rigidez à parede celular",
+      "Agir sobre os dendritos do neurônio seguinte e desencadear um novo impulso nervoso",
+      "Captar sons do ambiente"
+     ],
+     "correta": 2,
+     "explicacao": "Os neurotransmissores agem sobre os dendritos do neurônio seguinte e podem desencadear um novo impulso nervoso."
+    }
+   ]
+  },
+  {
+   "id": "ci-voluntarias",
+   "tipo": "multipla_escolha",
+   "disciplina": "Ciências",
+   "assunto": "Ações voluntárias e reflexos",
+   "variacoes": [
+    {
+     "enunciado": "Qual das ações abaixo é voluntária?",
+     "alternativas": [
+      "Tomar um copo de água",
+      "Bocejar",
+      "Espirrar",
+      "Os batimentos do coração"
+     ],
+     "correta": 0,
+     "explicacao": "Ações voluntárias obedecem à nossa vontade: decidimos fazê-las e podemos interrompê-las. Bocejo, espirro e batimentos são involuntários."
+    },
+    {
+     "enunciado": "Qual das ações abaixo é involuntária?",
+     "alternativas": [
+      "Ligar o computador",
+      "Desviar de um obstáculo de bicicleta",
+      "Tomar um copo de água",
+      "Espirrar"
+     ],
+     "correta": 3,
+     "explicacao": "O espirro não pode ser controlado pela vontade, por isso é involuntário. As outras são ações voluntárias."
+    },
+    {
+     "enunciado": "Em uma ação voluntária, o que acontece com a informação sensorial?",
+     "alternativas": [
+      "Gera a resposta apenas na medula, sem o cérebro",
+      "Não chega ao sistema nervoso",
+      "É transmitida ao cérebro, que a analisa e elabora a resposta mais adequada",
+      "Fica guardada na pele"
+     ],
+     "correta": 2,
+     "explicacao": "Nas ações voluntárias, a informação sensorial vai ao cérebro, que a analisa e elabora a resposta."
+    }
+   ]
+  },
+  {
+   "id": "ci-arco-reflexo",
+   "tipo": "multipla_escolha",
+   "disciplina": "Ciências",
+   "assunto": "Ações voluntárias e reflexos",
+   "variacoes": [
+    {
+     "enunciado": "Ao tocar um objeto muito quente, retiramos a mão rapidamente. Quem gera essa resposta, no arco reflexo?",
+     "alternativas": [
+      "A medula espinal",
+      "O cérebro",
+      "O cerebelo",
+      "Os ossos da mão"
+     ],
+     "correta": 0,
+     "explicacao": "No arco reflexo, a resposta é gerada pela medula espinal e o cérebro não desempenha nenhum papel."
+    },
+    {
+     "enunciado": "Como se chama o caminho percorrido pelos impulsos nos atos reflexos involuntários?",
+     "alternativas": [
+      "Sinapse",
+      "Arco reflexo",
+      "Neurotransmissor",
+      "Tronco encefálico"
+     ],
+     "correta": 1,
+     "explicacao": "O caminho percorrido pelos impulsos nos atos reflexos é chamado de arco reflexo."
+    },
+    {
+     "enunciado": "Por que o ato reflexo ajuda o organismo em situações de emergência?",
+     "alternativas": [
+      "Porque é lento e muito pensado",
+      "Porque depende da vontade do cérebro",
+      "Porque a resposta é rápida e ocorre antes de tomarmos consciência do que está acontecendo",
+      "Porque só acontece quando dormimos"
+     ],
+     "correta": 2,
+     "explicacao": "A resposta é rápida e gerada pela medula, então o corpo reage antes de percebermos o que está ocorrendo."
+    }
+   ]
+  },
+  {
+   "id": "ci-receptores",
+   "tipo": "multipla_escolha",
+   "disciplina": "Ciências",
+   "assunto": "Tato, gustação e olfato",
+   "variacoes": [
+    {
+     "enunciado": "O que são receptores, nos órgãos dos sentidos?",
+     "alternativas": [
+      "Células especializadas em captar informações do ambiente e transformá-las em impulsos nervosos",
+      "Ossos que protegem o encéfalo",
+      "Músculos que se contraem",
+      "Líquidos que lubrificam as articulações"
+     ],
+     "correta": 0,
+     "explicacao": "Receptores são células especializadas em captar informações do ambiente, como calor, luz e sons, e transformá-las em impulsos nervosos."
+    },
+    {
+     "enunciado": "Quais são os cinco sentidos do ser humano?",
+     "alternativas": [
+      "Tato, equilíbrio, visão, audição e memória",
+      "Tato, gustação, olfato, visão e audição",
+      "Gustação, olfato, pensamento, visão e audição",
+      "Tato, gustação, olfato, respiração e audição"
+     ],
+     "correta": 1,
+     "explicacao": "Os cinco sentidos são tato, gustação, olfato, visão e audição."
+    },
+    {
+     "enunciado": "O que acontece com as informações captadas pelos receptores dos órgãos dos sentidos?",
+     "alternativas": [
+      "Ficam guardadas nos receptores",
+      "Vão para os ossos",
+      "São transformadas em impulsos nervosos, conduzidos pelo sistema nervoso e interpretados como sensações",
+      "Desaparecem sem gerar sensação"
+     ],
+     "correta": 2,
+     "explicacao": "Os impulsos nervosos são conduzidos pelo sistema nervoso, onde são interpretados como sensações: quente ou frio, claro ou escuro, salgado ou doce."
+    }
+   ]
+  },
+  {
+   "id": "ci-orgaos-sentidos",
+   "tipo": "relacao",
+   "disciplina": "Ciências",
+   "assunto": "Tato, gustação e olfato",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada sentido (Coluna A) com o seu principal órgão (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Tato",
+      "Gustação",
+      "Olfato"
+     ],
+     "colunaB": [
+      "Língua",
+      "Nariz",
+      "Pele"
+     ],
+     "alternativas": [
+      "1-C, 2-A, 3-B",
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 0,
+     "explicacao": "O principal órgão do tato é a pele (C), o da gustação é a língua (A) e o do olfato é o nariz (B)."
+    },
+    {
+     "enunciado": "Relacione cada estrutura (Coluna A) com o sentido a que pertence (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Receptores de substâncias aromáticas na parte superior da cavidade nasal",
+      "Células receptoras de estímulos táteis",
+      "Papilas gustativas"
+     ],
+     "colunaB": [
+      "Gustação",
+      "Tato",
+      "Olfato"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 3,
+     "explicacao": "Os receptores de odor ficam no nariz (olfato, C). Os receptores táteis ficam na pele (tato, B). As papilas gustativas são da gustação (A)."
+    },
+    {
+     "enunciado": "Relacione cada órgão (Coluna A) com o sentido (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Pele",
+      "Língua",
+      "Nariz"
+     ],
+     "colunaB": [
+      "Olfato",
+      "Tato",
+      "Gustação"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-C, 3-A",
+      "1-B, 2-A, 3-C"
+     ],
+     "correta": 2,
+     "explicacao": "A pele é o órgão do tato (B), a língua é o da gustação (C) e o nariz é o do olfato (A)."
+    }
+   ]
+  },
+  {
+   "id": "ci-gostos",
+   "tipo": "multipla_escolha",
+   "disciplina": "Ciências",
+   "assunto": "Tato, gustação e olfato",
+   "variacoes": [
+    {
+     "enunciado": "Quais são os cinco gostos principais interpretados pelo cérebro?",
+     "alternativas": [
+      "Doce, salgado, azedo, amargo e umami",
+      "Doce, salgado, azedo, amargo e picante",
+      "Doce, salgado, quente, frio e amargo",
+      "Doce, azedo, gelado, amargo e umami"
+     ],
+     "correta": 0,
+     "explicacao": "Os cinco gostos são doce, salgado, azedo, amargo e umami. O sabor dos alimentos vem da combinação deles com o olfato e as sensações táteis na língua."
+    },
+    {
+     "enunciado": "Qual é o quinto gosto, descoberto pelo químico japonês Kikunae Ikeda em 1908?",
+     "alternativas": [
+      "Picante",
+      "Umami",
+      "Cítrico",
+      "Metálico"
+     ],
+     "correta": 1,
+     "explicacao": "É o umami, gerado por uma substância chamada glutamato, presente em alimentos como queijo parmesão, cogumelos e peixes."
+    },
+    {
+     "enunciado": "Onde ficam as papilas gustativas, que têm receptores de estímulos gustativos?",
+     "alternativas": [
+      "Somente nos dentes",
+      "Na parte superior da cavidade nasal",
+      "Na língua, nas bochechas e no céu da boca",
+      "Na retina"
+     ],
+     "correta": 2,
+     "explicacao": "As papilas gustativas ficam principalmente na língua, mas também nas bochechas e no céu da boca."
+    }
+   ]
+  },
+  {
+   "id": "ci-estrutura-olho",
+   "tipo": "relacao",
+   "disciplina": "Ciências",
+   "assunto": "Visão",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada estrutura do olho (Coluna A) com a sua descrição (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Íris",
+      "Pupila",
+      "Retina"
+     ],
+     "colunaB": [
+      "abertura no centro da íris",
+      "camada mais interna do olho, com células receptoras de luz",
+      "parte colorida do olho"
+     ],
+     "alternativas": [
+      "1-C, 2-A, 3-B",
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 0,
+     "explicacao": "A íris é a parte colorida (C). A pupila é a abertura no centro da íris (A). A retina é a camada mais interna, com as células receptoras de luz (B)."
+    },
+    {
+     "enunciado": "Relacione cada descrição (Coluna A) com a estrutura do olho (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Camada mais externa e resistente (branco dos olhos)",
+      "Dá foco à imagem",
+      "Transmite os impulsos nervosos ao cérebro"
+     ],
+     "colunaB": [
+      "Nervo óptico",
+      "Lente",
+      "Esclera"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 3,
+     "explicacao": "A esclera é a camada mais externa (C). A lente dá foco à imagem (B). O nervo óptico leva os impulsos ao cérebro (A)."
+    },
+    {
+     "enunciado": "Relacione cada estrutura (Coluna A) com a sua função (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Esclera",
+      "Íris",
+      "Nervo óptico"
+     ],
+     "colunaB": [
+      "regula a quantidade de luz que entra, aumentando e diminuindo a pupila",
+      "camada mais externa e resistente do olho",
+      "leva os impulsos nervosos ao cérebro"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-A, 3-C",
+      "1-B, 2-C, 3-A"
+     ],
+     "correta": 2,
+     "explicacao": "A esclera é a camada mais externa (B). A íris regula a entrada de luz (A). O nervo óptico leva os impulsos ao cérebro (C)."
+    }
+   ]
+  },
+  {
+   "id": "ci-cones-bastonetes",
+   "tipo": "multipla_escolha",
+   "disciplina": "Ciências",
+   "assunto": "Visão",
+   "variacoes": [
+    {
+     "enunciado": "Na retina há dois tipos de células receptoras de luz. Qual delas é estimulada mesmo com luz fraca, mas não distingue cores?",
+     "alternativas": [
+      "Bastonetes",
+      "Cones",
+      "Neurônios",
+      "Gliócitos"
+     ],
+     "correta": 0,
+     "explicacao": "Os bastonetes funcionam com luz fraca, mas não distinguem cores. Os cones percebem as cores, mas só são estimulados sob luz intensa."
+    },
+    {
+     "enunciado": "Quais células da retina são responsáveis pela percepção das cores e só são estimuladas sob luz intensa?",
+     "alternativas": [
+      "Bastonetes",
+      "Cones",
+      "Miócitos",
+      "Papilas"
+     ],
+     "correta": 1,
+     "explicacao": "São os cones. Combinando as cores primárias (vermelho, amarelo e azul), eles permitem distinguir uma infinidade de cores."
+    },
+    {
+     "enunciado": "Em um ambiente com pouca luz, é difícil distinguir cores. Qual é a explicação?",
+     "alternativas": [
+      "Os bastonetes só funcionam com luz intensa",
+      "A córnea deixa de existir",
+      "Os cones precisam de luz intensa, e os bastonetes não distinguem cores",
+      "A esclera fica transparente"
+     ],
+     "correta": 2,
+     "explicacao": "Com pouca luz, quem funciona são os bastonetes, que não distinguem cores. Os cones, que percebem cores, só são estimulados com luz intensa."
+    }
+   ]
+  },
+  {
+   "id": "ci-orelha",
+   "tipo": "relacao",
+   "disciplina": "Ciências",
+   "assunto": "Audição",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada parte da orelha (Coluna A) com as estruturas que a formam (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Orelha externa",
+      "Orelha média",
+      "Orelha interna"
+     ],
+     "colunaB": [
+      "canais semicirculares e cóclea",
+      "pavilhão auricular e meato acústico externo",
+      "membrana timpânica, três ossículos e tuba auditiva"
+     ],
+     "alternativas": [
+      "1-B, 2-C, 3-A",
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-A, 3-C"
+     ],
+     "correta": 0,
+     "explicacao": "Orelha externa: pavilhão auricular e meato acústico (B). Orelha média: membrana timpânica, ossículos e tuba auditiva (C). Orelha interna: canais semicirculares e cóclea (A)."
+    },
+    {
+     "enunciado": "Relacione cada conjunto de estruturas (Coluna A) com a parte da orelha (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Pavilhão auricular e meato acústico externo",
+      "Canais semicirculares e cóclea",
+      "Membrana timpânica, ossículos e tuba auditiva"
+     ],
+     "colunaB": [
+      "Orelha média",
+      "Orelha interna",
+      "Orelha externa"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A",
+      "1-C, 2-A, 3-B"
+     ],
+     "correta": 2,
+     "explicacao": "Pavilhão e meato: orelha externa (C). Canais semicirculares e cóclea: orelha interna (B). Membrana timpânica, ossículos e tuba: orelha média (A)."
+    },
+    {
+     "enunciado": "Relacione cada parte da orelha (Coluna A) com as estruturas que a formam (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Orelha interna",
+      "Orelha externa",
+      "Orelha média"
+     ],
+     "colunaB": [
+      "pavilhão auricular e meato acústico externo",
+      "membrana timpânica e ossículos",
+      "cóclea e canais semicirculares"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 2,
+     "explicacao": "Orelha interna: cóclea e canais semicirculares (C). Orelha externa: pavilhão e meato (A). Orelha média: membrana timpânica e ossículos (B)."
+    }
+   ]
+  },
+  {
+   "id": "ci-intensidade-sons",
+   "tipo": "multipla_escolha",
+   "disciplina": "Ciências",
+   "assunto": "Audição",
+   "variacoes": [
+    {
+     "enunciado": "Em qual unidade é medida a intensidade dos sons?",
+     "alternativas": [
+      "Decibel (dB)",
+      "Metro (m)",
+      "Grama (g)",
+      "Litro (L)"
+     ],
+     "correta": 0,
+     "explicacao": "A intensidade dos sons é medida em decibel (dB)."
+    },
+    {
+     "enunciado": "Sons de até quantos decibéis são considerados inofensivos à audição?",
+     "alternativas": [
+      "20 dB",
+      "85 dB",
+      "120 dB",
+      "140 dB"
+     ],
+     "correta": 1,
+     "explicacao": "Sons de até 85 dB são inofensivos. Ruídos acima de 120 dB podem causar dor."
+    },
+    {
+     "enunciado": "O uso contínuo de fones de ouvido com volume alto pode causar:",
+     "alternativas": [
+      "Melhora da visão",
+      "Fortalecimento dos ossos",
+      "Danos à audição",
+      "Aumento do olfato"
+     ],
+     "correta": 2,
+     "explicacao": "Sons de grande intensidade, quando contínuos, são poluição sonora e podem causar dor de cabeça, irritabilidade e até diminuição da capacidade auditiva."
+    }
+   ]
+  },
+  {
+   "id": "ci-esqueleto",
+   "tipo": "multipla_escolha",
+   "disciplina": "Ciências",
+   "assunto": "Sistema esquelético",
+   "variacoes": [
+    {
+     "enunciado": "Quantos ossos tem o corpo de um adulto?",
+     "alternativas": [
+      "206",
+      "33",
+      "22",
+      "12"
+     ],
+     "correta": 0,
+     "explicacao": "O corpo de um adulto tem 206 ossos. (33 é o número de vértebras e 22 é o de ossos do crânio.)"
+    },
+    {
+     "enunciado": "Qual é uma das funções principais dos ossos?",
+     "alternativas": [
+      "Digerir os alimentos",
+      "Sustentar o corpo e proteger os órgãos internos",
+      "Captar sons",
+      "Produzir impulsos nervosos"
+     ],
+     "correta": 1,
+     "explicacao": "As funções dos ossos são sustentação, proteção dos órgãos internos, movimento, produção de células do sangue e armazenamento de substâncias, como cálcio e fósforo."
+    },
+    {
+     "enunciado": "Quais substâncias são armazenadas nos ossos?",
+     "alternativas": [
+      "Glutamato e celulose",
+      "Peptidoglicano e DNA",
+      "Cálcio e fósforo",
+      "Líquido sinovial e saliva"
+     ],
+     "correta": 2,
+     "explicacao": "Os ossos armazenam cálcio e fósforo."
+    }
+   ]
+  },
+  {
+   "id": "ci-tipos-osso",
+   "tipo": "relacao",
+   "disciplina": "Ciências",
+   "assunto": "Sistema esquelético",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada tipo de osso (Coluna A) com um exemplo (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Chatos",
+      "Irregulares",
+      "Longos"
+     ],
+     "colunaB": [
+      "vértebras",
+      "fêmur",
+      "ossos do crânio"
+     ],
+     "alternativas": [
+      "1-C, 2-A, 3-B",
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 0,
+     "explicacao": "Os ossos chatos são como os do crânio (C). Os irregulares, como as vértebras (A). Os longos, como o fêmur (B)."
+    },
+    {
+     "enunciado": "Relacione cada exemplo de osso (Coluna A) com o seu tipo (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Ossos do crânio",
+      "Vértebras",
+      "Fêmur"
+     ],
+     "colunaB": [
+      "Longo",
+      "Chato",
+      "Irregular"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 1,
+     "explicacao": "Ossos do crânio são chatos (B), vértebras são irregulares (C) e o fêmur é longo (A)."
+    },
+    {
+     "enunciado": "Relacione cada exemplo de osso (Coluna A) com o seu tipo (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Ossos do carpo e do tarso",
+      "Fêmur",
+      "Ossos do crânio"
+     ],
+     "colunaB": [
+      "Longo",
+      "Chato",
+      "Curto"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 2,
+     "explicacao": "Ossos do carpo e do tarso são curtos (C), o fêmur é longo (A) e os ossos do crânio são chatos (B)."
+    }
+   ]
+  },
+  {
+   "id": "ci-articulacoes",
+   "tipo": "relacao",
+   "disciplina": "Ciências",
+   "assunto": "Sistema esquelético",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada tipo de articulação (Coluna A) com um exemplo (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Articulação móvel",
+      "Articulação semimóvel",
+      "Articulação imóvel"
+     ],
+     "colunaB": [
+      "entre as vértebras",
+      "entre os ossos do crânio",
+      "joelho e ombro"
+     ],
+     "alternativas": [
+      "1-C, 2-A, 3-B",
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 0,
+     "explicacao": "Joelho e ombro são articulações móveis (C). Entre as vértebras, semimóveis (A). Entre os ossos do crânio, imóveis (B)."
+    },
+    {
+     "enunciado": "Relacione cada descrição (Coluna A) com o tipo de articulação (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Permite movimentos amplos",
+      "Permite movimentos muito reduzidos",
+      "Não permite movimentos"
+     ],
+     "colunaB": [
+      "Imóvel",
+      "Móvel",
+      "Semimóvel"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 1,
+     "explicacao": "Movimentos amplos: móvel (B). Muito reduzidos: semimóvel (C). Nenhum movimento: imóvel (A)."
+    },
+    {
+     "enunciado": "Relacione cada exemplo (Coluna A) com o tipo de articulação (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Joelho",
+      "Entre as vértebras",
+      "Entre os ossos do crânio"
+     ],
+     "colunaB": [
+      "Imóvel",
+      "Semimóvel",
+      "Móvel"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A",
+      "1-C, 2-A, 3-B"
+     ],
+     "correta": 2,
+     "explicacao": "O joelho é articulação móvel (C). Entre as vértebras é semimóvel (B). Entre os ossos do crânio é imóvel (A)."
+    }
+   ]
+  },
+  {
+   "id": "ci-elementos-articulacao",
+   "tipo": "relacao",
+   "disciplina": "Ciências",
+   "assunto": "Sistema esquelético",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada elemento de uma articulação móvel (Coluna A) com a sua função (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Cartilagens",
+      "Ligamentos",
+      "Líquido sinovial"
+     ],
+     "colunaB": [
+      "funciona como lubrificante",
+      "diminuem o atrito e o desgaste dos ossos",
+      "impedem que os ossos saiam do lugar"
+     ],
+     "alternativas": [
+      "1-B, 2-C, 3-A",
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-A, 3-C"
+     ],
+     "correta": 0,
+     "explicacao": "As cartilagens diminuem o atrito e o desgaste (B). Os ligamentos mantêm os ossos no lugar (C). O líquido sinovial lubrifica (A)."
+    },
+    {
+     "enunciado": "Relacione cada função (Coluna A) com o elemento da articulação (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Lubrifica a articulação móvel",
+      "Mantém as articulações na posição correta",
+      "Recobre as superfícies dos ossos e diminui o desgaste"
+     ],
+     "colunaB": [
+      "Cartilagens",
+      "Ligamentos",
+      "Líquido sinovial"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A",
+      "1-C, 2-A, 3-B"
+     ],
+     "correta": 2,
+     "explicacao": "Lubrificar: líquido sinovial (C). Manter na posição correta: ligamentos (B). Recobrir os ossos e diminuir o desgaste: cartilagens (A)."
+    },
+    {
+     "enunciado": "Relacione cada elemento (Coluna A) com a sua função (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Ligamentos",
+      "Líquido sinovial",
+      "Cartilagens"
+     ],
+     "colunaB": [
+      "recobrem as superfícies dos ossos e diminuem o atrito",
+      "impedem que os ossos saiam do lugar",
+      "funciona como lubrificante"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-B, 3-A",
+      "1-B, 2-C, 3-A",
+      "1-B, 2-A, 3-C"
+     ],
+     "correta": 2,
+     "explicacao": "Ligamentos: impedem que os ossos saiam do lugar (B). Líquido sinovial: lubrificante (C). Cartilagens: recobrem os ossos e diminuem o atrito (A)."
+    }
+   ]
+  },
+  {
+   "id": "ci-tipos-musculo",
+   "tipo": "relacao",
+   "disciplina": "Ciências",
+   "assunto": "Sistema muscular",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada tipo de músculo (Coluna A) com a sua característica (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Estriado esquelético",
+      "Estriado cardíaco",
+      "Não estriado (liso)"
+     ],
+     "colunaB": [
+      "batimentos do coração; contração rápida e involuntária",
+      "movimentos de órgãos internos; contração lenta e involuntária",
+      "movimentação do corpo; contração rápida e voluntária"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 1,
+     "explicacao": "O esquelético move o corpo, com contração rápida e voluntária (C). O cardíaco faz o coração bater, de forma rápida e involuntária (A). O liso move órgãos internos, de forma lenta e involuntária (B)."
+    },
+    {
+     "enunciado": "Relacione cada característica (Coluna A) com o tipo de músculo (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Contração rápida e voluntária",
+      "Contração rápida e involuntária, no coração",
+      "Contração lenta e involuntária, em órgãos do sistema digestório"
+     ],
+     "colunaB": [
+      "Não estriado",
+      "Estriado cardíaco",
+      "Estriado esquelético"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 3,
+     "explicacao": "Rápida e voluntária: esquelético (C). Rápida e involuntária no coração: cardíaco (B). Lenta e involuntária nos órgãos internos: não estriado (A)."
+    },
+    {
+     "enunciado": "Relacione cada músculo (Coluna A) com o tipo a que pertence (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Bíceps",
+      "Músculo do coração",
+      "Músculo do intestino"
+     ],
+     "colunaB": [
+      "liso (não estriado)",
+      "estriado esquelético",
+      "estriado cardíaco"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-A, 3-C",
+      "1-B, 2-C, 3-A"
+     ],
+     "correta": 3,
+     "explicacao": "O bíceps é estriado esquelético (B). O músculo do coração é estriado cardíaco (C). O do intestino é liso, ou não estriado (A)."
+    }
+   ]
+  },
+  {
+   "id": "fi-socrates-dialogo",
+   "tipo": "multipla_escolha",
+   "disciplina": "Filosofia",
+   "assunto": "Sócrates e o diálogo",
+   "variacoes": [
+    {
+     "enunciado": "Para o filósofo Sócrates, qual era a melhor maneira de filosofar?",
+     "alternativas": [
+      "Pelo diálogo",
+      "Pela escrita de livros",
+      "Pela observação dos astros",
+      "Pela repetição de regras"
+     ],
+     "correta": 0,
+     "explicacao": "Sócrates acreditava que o diálogo era a melhor maneira de filosofar: conversando e fazendo perguntas, as pessoas chegavam a refletir sobre suas ideias."
+    },
+    {
+     "enunciado": "Sócrates conversava com as pessoas, fazia perguntas e as convidava a pensar. Que ideia dele isso mostra?",
+     "alternativas": [
+      "Que a filosofia só serve para estudar a natureza",
+      "Que o diálogo é a melhor maneira de filosofar",
+      "Que não se deve duvidar de nada",
+      "Que só os sábios podem pensar"
+     ],
+     "correta": 1,
+     "explicacao": "Para Sócrates, o diálogo era a melhor maneira de filosofar."
+    },
+    {
+     "enunciado": "Qual destes filósofos acreditava que o diálogo era o melhor caminho para filosofar?",
+     "alternativas": [
+      "Górgias",
+      "Protágoras",
+      "Sócrates",
+      "Querefonte"
+     ],
+     "correta": 2,
+     "explicacao": "Foi Sócrates. Górgias e Protágoras eram filósofos sofistas, e Querefonte foi um conhecido de Sócrates que consultou o oráculo."
+    }
+   ]
+  },
+  {
+   "id": "fi-vida-exame",
+   "tipo": "multipla_escolha",
+   "disciplina": "Filosofia",
+   "assunto": "Sócrates e o diálogo",
+   "variacoes": [
+    {
+     "enunciado": "O que Sócrates quis dizer com a frase \"uma vida sem exame não vale a pena ser vivida\"?",
+     "alternativas": [
+      "Que devemos refletir sobre a nossa própria vida e as nossas ações",
+      "Que devemos fazer muitas provas",
+      "Que é melhor viver sem se preocupar com nada",
+      "Que não devemos pensar no que fazemos"
+     ],
+     "correta": 0,
+     "explicacao": "Examinar a vida é refletir sobre o que pensamos e fazemos. Para Sócrates, uma vida sem essa reflexão não vale a pena."
+    },
+    {
+     "enunciado": "Segundo Sócrates, vale a pena a vida de quem:",
+     "alternativas": [
+      "Segue o que os outros mandam sem perguntar",
+      "Decora tudo o que lê",
+      "Examina, isto é, reflete sobre o que pensa e faz",
+      "Evita conversar com os outros"
+     ],
+     "correta": 2,
+     "explicacao": "Para Sócrates, vale a pena a vida examinada, em que a pessoa reflete sobre suas ideias e sua conduta."
+    },
+    {
+     "enunciado": "Fazer perguntas sobre si mesmo, sobre as próprias ideias e a própria conduta combina com qual ideia de Sócrates?",
+     "alternativas": [
+      "Uma vida sem exame não vale a pena ser vivida",
+      "O diálogo deve ser evitado",
+      "As sombras são a única realidade",
+      "Só a natureza merece ser estudada"
+     ],
+     "correta": 0,
+     "explicacao": "Refletir sobre si mesmo é examinar a própria vida, ideia central do pensamento de Sócrates."
+    }
+   ]
+  },
+  {
+   "id": "fi-olhar-reflexivo",
+   "tipo": "multipla_escolha",
+   "disciplina": "Filosofia",
+   "assunto": "Sócrates e o diálogo",
+   "variacoes": [
+    {
+     "enunciado": "O que mudou na filosofia com Sócrates e os sofistas (Górgias e Protágoras)?",
+     "alternativas": [
+      "O olhar reflexivo passou da natureza para as coisas humanas",
+      "O olhar passou das coisas humanas para a natureza",
+      "A filosofia deixou de fazer perguntas",
+      "Os filósofos passaram a estudar só os astros"
+     ],
+     "correta": 0,
+     "explicacao": "Eles mudaram a direção do olhar reflexivo, que foi da natureza para as coisas humanas."
+    },
+    {
+     "enunciado": "Os filósofos pré-socráticos perguntavam sobre o elemento primordial da natureza. O que Sócrates e os sofistas passaram a discutir?",
+     "alternativas": [
+      "A origem dos metais",
+      "O movimento dos planetas",
+      "Valores humanos, como a justiça, o belo e o bom",
+      "A forma das nuvens"
+     ],
+     "correta": 2,
+     "explicacao": "Eles discutiam os valores humanos, como a justiça, o belo e o bom."
+    },
+    {
+     "enunciado": "Qual destes é um dos valores humanos discutidos por Sócrates e pelos sofistas?",
+     "alternativas": [
+      "O peso das pedras",
+      "A temperatura do mar",
+      "A velocidade do vento",
+      "A justiça"
+     ],
+     "correta": 3,
+     "explicacao": "A justiça, o belo e o bom eram valores humanos discutidos por eles."
+    }
+   ]
+  },
+  {
+   "id": "fi-conhece-te",
+   "tipo": "multipla_escolha",
+   "disciplina": "Filosofia",
+   "assunto": "Autoconhecimento",
+   "variacoes": [
+    {
+     "enunciado": "Qual frase ficou associada ao pensamento de Sócrates?",
+     "alternativas": [
+      "Conhece-te a ti mesmo",
+      "Penso, logo existo",
+      "Tudo é água",
+      "A vida é sonho"
+     ],
+     "correta": 0,
+     "explicacao": "A frase \"Conhece-te a ti mesmo\" resume a ideia de que a verdade é procurada dentro de nós mesmos."
+    },
+    {
+     "enunciado": "Segundo a tradição, onde estaria inscrita a frase \"Conhece-te a ti mesmo\"?",
+     "alternativas": [
+      "No templo de Zeus, em Atenas",
+      "No templo de Apolo, em Delfos",
+      "No templo de Atena, em Esparta",
+      "No templo de Apolo, em Roma"
+     ],
+     "correta": 1,
+     "explicacao": "Segundo a tradição, a frase estaria no portal do templo de Apolo, na cidade grega de Delfos."
+    },
+    {
+     "enunciado": "O que a frase \"Conhece-te a ti mesmo\" indica sobre o pensamento de Sócrates?",
+     "alternativas": [
+      "Que só se deve estudar a natureza",
+      "Que as pessoas não precisam refletir",
+      "Que o ser humano deve fazer perguntas sobre si mesmo, refletindo sobre suas ideias e sua conduta",
+      "Que a verdade vem sempre de fora"
+     ],
+     "correta": 2,
+     "explicacao": "Para Sócrates, antes de conhecer as coisas, as pessoas deveriam se autoconhecer."
+    }
+   ]
+  },
+  {
+   "id": "fi-parteira",
+   "tipo": "multipla_escolha",
+   "disciplina": "Filosofia",
+   "assunto": "Autoconhecimento",
+   "variacoes": [
+    {
+     "enunciado": "Sócrates dizia que não ensinava ninguém. Com qual profissional o texto o compara, ao ajudar ideias a \"nascer\"?",
+     "alternativas": [
+      "Com a parteira",
+      "Com o sacerdote",
+      "Com o soldado",
+      "Com o escultor"
+     ],
+     "correta": 0,
+     "explicacao": "Assim como a parteira ajuda a nascer um filho que não é dela, Sócrates ajudava a \"nascer\" ideias que não eram suas."
+    },
+    {
+     "enunciado": "De quem eram as ideias verdadeiras que vinham à luz nas conversas com Sócrates?",
+     "alternativas": [
+      "Somente de Sócrates",
+      "Das pessoas que conversavam com ele",
+      "Dos deuses",
+      "Do oráculo"
+     ],
+     "correta": 1,
+     "explicacao": "As ideias eram das pessoas que conversavam com ele."
+    },
+    {
+     "enunciado": "Sócrates dizia que não era sábio e que não ensinava ninguém. Como seus interlocutores descobriam a verdade?",
+     "alternativas": [
+      "Decorando o que ele ditava",
+      "Consultando o oráculo todos os dias",
+      "Copiando livros",
+      "Por si mesmos, com a colaboração ou o incentivo do filósofo"
+     ],
+     "correta": 3,
+     "explicacao": "Os interlocutores descobriam a verdade por si mesmos, apenas com a colaboração ou o incentivo de Sócrates."
+    }
+   ]
+  },
+  {
+   "id": "fi-oraculo",
+   "tipo": "multipla_escolha",
+   "disciplina": "Filosofia",
+   "assunto": "Autoconhecimento",
+   "variacoes": [
+    {
+     "enunciado": "Segundo o livro, o que é um oráculo?",
+     "alternativas": [
+      "Um tipo de escultura grega",
+      "Sacerdote encarregado de consultar uma divindade e transmitir sua mensagem",
+      "Uma filosofia da natureza",
+      "Uma cidade grega"
+     ],
+     "correta": 1,
+     "explicacao": "Oráculo é o sacerdote encarregado de consultar uma divindade e transmitir sua mensagem."
+    },
+    {
+     "enunciado": "Querefonte, conhecido de Sócrates, foi consultar o oráculo no templo de Apolo. O que o oráculo disse?",
+     "alternativas": [
+      "Que Sócrates devia deixar Atenas",
+      "Que a Terra é plana",
+      "Que Sócrates era o mais sábio de todos os homens",
+      "Que não existia sabedoria"
+     ],
+     "correta": 2,
+     "explicacao": "De acordo com Platão, o oráculo disse que Sócrates era o mais sábio de todos os homens."
+    },
+    {
+     "enunciado": "Onde ficam as ruínas do templo de Apolo mostradas no livro?",
+     "alternativas": [
+      "Em Delfos, na Grécia",
+      "Em Esparta, na Itália",
+      "Em Roma, na Itália",
+      "Em Alexandria, no Egito"
+     ],
+     "correta": 0,
+     "explicacao": "As ruínas do templo de Apolo ficam na cidade de Delfos, na Grécia."
+    }
+   ]
+  },
+  {
+   "id": "fi-cacador-de-mim",
+   "tipo": "multipla_escolha",
+   "disciplina": "Filosofia",
+   "assunto": "Autoconhecimento",
+   "variacoes": [
+    {
+     "enunciado": "A canção \"Caçador de Mim\" (de Sérgio Magrão e Luiz Carlos Sá) fala de alguém que procura se encontrar e entender o que sente. Qual ideia de Sócrates tem mais a ver com esse tema?",
+     "alternativas": [
+      "O autoconhecimento: \"Conhece-te a ti mesmo\"",
+      "Existe um elemento primordial da natureza",
+      "As sombras são a única realidade",
+      "O bullying é uma prática cruel"
+     ],
+     "correta": 0,
+     "explicacao": "Quem procura entender a si mesmo está em busca de autoconhecimento, ideia associada à frase \"Conhece-te a ti mesmo\"."
+    },
+    {
+     "enunciado": "Na filosofia de Sócrates, quem busca entender a si mesmo, suas ideias e sua conduta desenvolve:",
+     "alternativas": [
+      "Um oráculo",
+      "Autoconhecimento",
+      "Uma alegoria",
+      "Um pré-socrático"
+     ],
+     "correta": 1,
+     "explicacao": "Esse processo de olhar para si mesmo e refletir sobre as próprias atitudes é o autoconhecimento."
+    },
+    {
+     "enunciado": "Qual atitude é um exemplo de autoconhecimento?",
+     "alternativas": [
+      "Copiar a opinião de todo mundo",
+      "Evitar pensar sobre si",
+      "Parar para refletir sobre o que sinto, penso e faço",
+      "Culpar sempre os outros"
+     ],
+     "correta": 2,
+     "explicacao": "Autoconhecimento é refletir sobre si mesmo, suas ideias e sua conduta."
+    }
+   ]
+  },
+  {
+   "id": "fi-caverna-situacao",
+   "tipo": "multipla_escolha",
+   "disciplina": "Filosofia",
+   "assunto": "Alegoria da Caverna (Platão)",
+   "variacoes": [
+    {
+     "enunciado": "Na Alegoria da Caverna, de Platão, o que os prisioneiros acorrentados pensam sobre as sombras projetadas no fundo?",
+     "alternativas": [
+      "Que as sombras são os objetos verdadeiros e a única realidade",
+      "Que são apenas truques de luz",
+      "Que vêm do Sol",
+      "Que são desenhos feitos por eles"
+     ],
+     "correta": 0,
+     "explicacao": "Os prisioneiros só veem as sombras e pensam que elas são os objetos verdadeiros e a única realidade."
+    },
+    {
+     "enunciado": "Na caverna, os prisioneiros olham fixamente para o fundo. O que produz as sombras que eles veem?",
+     "alternativas": [
+      "O Sol",
+      "Objetos erguidos por pessoas atrás de um muro, iluminados pelo fogo",
+      "A Lua",
+      "Os próprios prisioneiros em pé"
+     ],
+     "correta": 1,
+     "explicacao": "Pessoas passam atrás de um muro erguendo objetos, e a luz do fogo projeta as sombras no fundo da caverna."
+    },
+    {
+     "enunciado": "Por que os prisioneiros da caverna vivem na ilusão?",
+     "alternativas": [
+      "Porque já saíram da caverna",
+      "Porque conhecem o Sol",
+      "Porque só veem sombras e acreditam que elas são a única realidade",
+      "Porque conversam com Sócrates"
+     ],
+     "correta": 2,
+     "explicacao": "Eles nunca viram os objetos reais, apenas sombras, e por isso tomam as sombras pela realidade."
+    }
+   ]
+  },
+  {
+   "id": "fi-caverna-saida",
+   "tipo": "multipla_escolha",
+   "disciplina": "Filosofia",
+   "assunto": "Alegoria da Caverna (Platão)",
+   "variacoes": [
+    {
+     "enunciado": "Se um prisioneiro fosse levado para fora da caverna, o que ele observaria primeiro?",
+     "alternativas": [
+      "O Sol diretamente",
+      "As sombras ou os reflexos das coisas",
+      "As estrelas",
+      "Nada, pois não haveria luz"
+     ],
+     "correta": 1,
+     "explicacao": "Primeiro ele olharia as sombras ou os reflexos, depois as próprias coisas e seres, e por fim o Sol."
+    },
+    {
+     "enunciado": "Qual é a ordem do que o prisioneiro libertado observaria fora da caverna?",
+     "alternativas": [
+      "O Sol, depois as sombras, depois as coisas",
+      "As coisas, depois o Sol, depois as sombras",
+      "Só o Sol, o tempo todo",
+      "Sombras e reflexos, depois as próprias coisas e seres, por fim o Sol"
+     ],
+     "correta": 3,
+     "explicacao": "A luz do sol dói nos olhos no início. É preciso um tempo para se habituar, e só no fim ele poderia contemplar o Sol."
+    },
+    {
+     "enunciado": "Por que o prisioneiro libertado sentiria incômodo e talvez achasse as sombras mais reais do que os objetos?",
+     "alternativas": [
+      "Porque a luz ofusca a visão e traz desconforto e estranhamento",
+      "Porque ele já conhecia tudo",
+      "Porque ficaria no escuro",
+      "Porque não existiria luz fora da caverna"
+     ],
+     "correta": 0,
+     "explicacao": "A luz do fogo ofusca a visão, e o desconforto e o estranhamento podem fazê-lo achar que as sombras são mais reais."
+    }
+   ]
+  },
+  {
+   "id": "fi-caverna-elementos",
+   "tipo": "relacao",
+   "disciplina": "Filosofia",
+   "assunto": "Alegoria da Caverna (Platão)",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada elemento da Alegoria da Caverna (Coluna A) com a sua descrição (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Prisioneiros",
+      "Fogo",
+      "Sombras"
+     ],
+     "colunaB": [
+      "iluminam o ambiente e projetam as sombras dos objetos",
+      "o que os prisioneiros acreditam ser a única realidade",
+      "pessoas acorrentadas desde sempre, de frente para o fundo da caverna"
+     ],
+     "alternativas": [
+      "1-C, 2-A, 3-B",
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 0,
+     "explicacao": "Os prisioneiros estão acorrentados de frente para o fundo (C). O fogo ilumina e projeta as sombras (A). As sombras são tomadas como a única realidade (B)."
+    },
+    {
+     "enunciado": "Relacione cada descrição (Coluna A) com o elemento da alegoria (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Pessoas mantidas acorrentadas durante toda a vida",
+      "Queima a certa distância dos prisioneiros",
+      "São projetadas no fundo da caverna"
+     ],
+     "colunaB": [
+      "Sombras",
+      "Fogo",
+      "Prisioneiros"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 3,
+     "explicacao": "Quem está acorrentado são os prisioneiros (C). O que queima é o fogo (B). O que é projetado no fundo são as sombras (A)."
+    },
+    {
+     "enunciado": "Relacione cada elemento (Coluna A) com a sua função na história (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Sombras",
+      "Prisioneiros",
+      "Fogo"
+     ],
+     "colunaB": [
+      "olham fixamente para o fundo e não podem se mover",
+      "são projetadas na parede e tomadas como realidade",
+      "fornece a luz que projeta as sombras"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-A, 3-C",
+      "1-B, 2-C, 3-A"
+     ],
+     "correta": 2,
+     "explicacao": "As sombras são tomadas como realidade (B). Os prisioneiros olham para o fundo sem se mover (A). O fogo fornece a luz (C)."
+    }
+   ]
+  },
+  {
+   "id": "fi-etica",
+   "tipo": "multipla_escolha",
+   "disciplina": "Filosofia",
+   "assunto": "Ética e bullying",
+   "variacoes": [
+    {
+     "enunciado": "O que significa dizer que o ser humano é o único animal que desenvolve o pensamento ético?",
+     "alternativas": [
+      "Que ele reflete sobre o próprio comportamento, investigando os princípios que orientam suas ações",
+      "Que ele obedece apenas ao instinto",
+      "Que ele não precisa avaliar suas ações",
+      "Que ele estuda apenas a natureza"
+     ],
+     "correta": 0,
+     "explicacao": "O pensamento ético é refletir sobre o próprio comportamento e investigar os princípios que motivam e orientam as ações."
+    },
+    {
+     "enunciado": "A reflexão sobre valores nos ajuda a avaliar nossas ações. Que tipo de julgamento ela permite?",
+     "alternativas": [
+      "Se são rápidas ou lentas",
+      "Se são certas ou erradas, prudentes ou imprudentes, justas ou injustas",
+      "Se são grandes ou pequenas",
+      "Se são caras ou baratas"
+     ],
+     "correta": 1,
+     "explicacao": "Refletir sobre valores ajuda a determinar se as ações são certas ou erradas, prudentes ou imprudentes, justas ou injustas."
+    },
+    {
+     "enunciado": "Por que é importante refletir sobre valores como a justiça?",
+     "alternativas": [
+      "Porque garante que nunca erraremos",
+      "Porque substitui as leis",
+      "Porque nos ajuda a avaliar nossas ações e saber se estão certas ou erradas",
+      "Porque ensina a calcular"
+     ],
+     "correta": 2,
+     "explicacao": "Essa reflexão nos ajuda a avaliar nossas ações, mas não garante que nunca vamos errar."
+    }
+   ]
+  },
+  {
+   "id": "fi-bullying-conceito",
+   "tipo": "multipla_escolha",
+   "disciplina": "Filosofia",
+   "assunto": "Ética e bullying",
+   "variacoes": [
+    {
+     "enunciado": "De qual palavra inglesa vem o termo bullying, e o que ela significa?",
+     "alternativas": [
+      "Bully, que significa valentão",
+      "Bell, que significa sino",
+      "Bull, que significa touro",
+      "Buy, que significa comprar"
+     ],
+     "correta": 0,
+     "explicacao": "Bullying vem de bully, que significa valentão. O termo dá nome à prática de agressões propositais e repetitivas contra alguém."
+    },
+    {
+     "enunciado": "O que caracteriza o bullying nas escolas?",
+     "alternativas": [
+      "Uma briga única entre amigos que logo fazem as pazes",
+      "Agressões físicas ou verbais feitas repetidamente por um ou mais alunos contra uma pessoa",
+      "Uma brincadeira que todos acham divertida",
+      "Uma discussão sobre um trabalho em grupo"
+     ],
+     "correta": 1,
+     "explicacao": "O bullying é feito de agressões propositais e repetidas, físicas ou verbais, que humilham, intimidam ou discriminam a vítima."
+    },
+    {
+     "enunciado": "Qual destas situações é um exemplo de bullying?",
+     "alternativas": [
+      "Elogiar um colega pelo trabalho bem feito",
+      "Chamar um colega para estudar",
+      "Dar apelidos ofensivos a um colega, repetidamente",
+      "Pedir um lápis emprestado"
+     ],
+     "correta": 2,
+     "explicacao": "Dar apelidos ofensivos repetidamente é uma das formas de bullying descritas no livro."
+    }
+   ]
+  },
+  {
+   "id": "fi-bullying-consequencias",
+   "tipo": "multipla_escolha",
+   "disciplina": "Filosofia",
+   "assunto": "Ética e bullying",
+   "variacoes": [
+    {
+     "enunciado": "Que sentimentos o bullying costuma provocar na vítima?",
+     "alternativas": [
+      "Impotência, raiva e medo",
+      "Alegria, calma e confiança",
+      "Orgulho, sono e fome",
+      "Curiosidade e sorte"
+     ],
+     "correta": 0,
+     "explicacao": "O bullying causa profundo sofrimento, com sentimentos de impotência, de raiva e de medo."
+    },
+    {
+     "enunciado": "Quais podem ser consequências do bullying para a vítima?",
+     "alternativas": [
+      "Melhorar as notas",
+      "Comprometer o desempenho escolar e o desenvolvimento emocional, psicológico e social",
+      "Torná-la mais popular",
+      "Não causar nenhum efeito"
+     ],
+     "correta": 1,
+     "explicacao": "A vítima pode ter o desempenho escolar prejudicado, ficar deprimida ou ter dificuldade de se relacionar, até na vida adulta."
+    },
+    {
+     "enunciado": "Por que o livro chama o bullying de prática cruel?",
+     "alternativas": [
+      "Porque só acontece em escolas particulares",
+      "Porque é permitido por lei",
+      "Porque causa profundo sofrimento à vítima, que pode sentir os efeitos até na vida adulta",
+      "Porque é uma forma de diálogo"
+     ],
+     "correta": 2,
+     "explicacao": "O bullying causa profundo sofrimento e pode deixar marcas emocionais que duram até a vida adulta."
+    }
+   ]
+  },
+  {
+   "id": "ge-rural-urbano",
+   "tipo": "multipla_escolha",
+   "disciplina": "Geografia",
+   "assunto": "Transformação socioespacial do Brasil",
+   "variacoes": [
+    {
+     "enunciado": "Durante o século XX, o que aconteceu com o Brasil?",
+     "alternativas": [
+      "Deixou de ser rural e passou a ser predominantemente urbano",
+      "Continuou predominantemente rural",
+      "Ficou sem moradores nas cidades",
+      "Passou a ter todos os moradores no campo"
+     ],
+     "correta": 0,
+     "explicacao": "Durante o século XX o Brasil deixou de ser rural e passou a ser predominantemente urbano."
+    },
+    {
+     "enunciado": "Ao longo do século XX, em qual direção ocorreu a principal mudança no local de moradia dos brasileiros?",
+     "alternativas": [
+      "Da cidade para o campo",
+      "Do campo para a cidade",
+      "Do litoral para o exterior",
+      "Das cidades para as florestas"
+     ],
+     "correta": 1,
+     "explicacao": "O Brasil deixou de ser rural e passou a ser predominantemente urbano: a população foi do campo para a cidade."
+    },
+    {
+     "enunciado": "Depois das transformações do século XX, o Brasil passou a ser predominantemente:",
+     "alternativas": [
+      "Rural",
+      "Desabitado",
+      "Urbano",
+      "Agrícola em todo o território"
+     ],
+     "correta": 2,
+     "explicacao": "A maior parte da população brasileira passou a viver nas cidades: o país é predominantemente urbano."
+    }
+   ]
+  },
+  {
+   "id": "ge-trabalho-setor",
+   "tipo": "multipla_escolha",
+   "disciplina": "Geografia",
+   "assunto": "Transformação socioespacial do Brasil",
+   "variacoes": [
+    {
+     "enunciado": "Antes, a maior parte dos trabalhadores brasileiros ocupava vagas em qual setor? E hoje, em qual setor trabalha a maioria?",
+     "alternativas": [
+      "Antes no primário; hoje no terciário",
+      "Antes no terciário; hoje no primário",
+      "Antes no secundário; hoje no primário",
+      "Antes no primário; hoje no secundário"
+     ],
+     "correta": 0,
+     "explicacao": "Antes a maior parte trabalhava no setor primário. Hoje a maior parte dos brasileiros trabalha no terciário."
+    },
+    {
+     "enunciado": "Hoje, a maior parte dos brasileiros trabalha em qual setor da economia?",
+     "alternativas": [
+      "Primário",
+      "Secundário",
+      "Terciário",
+      "Nenhum setor"
+     ],
+     "correta": 2,
+     "explicacao": "A maioria trabalha no setor terciário (comércio e serviços)."
+    },
+    {
+     "enunciado": "Antigamente, a maior parte dos trabalhadores brasileiros atuava no setor primário. Isso quer dizer que trabalhavam principalmente com:",
+     "alternativas": [
+      "Comércio e serviços",
+      "Transformação de matéria-prima em produtos",
+      "Produção de matéria-prima, como na agricultura e na pesca",
+      "Distribuição de produtos"
+     ],
+     "correta": 2,
+     "explicacao": "O setor primário produz matéria-prima, retirando recursos da natureza."
+    }
+   ]
+  },
+  {
+   "id": "ge-cadeia-produtiva",
+   "tipo": "relacao",
+   "disciplina": "Geografia",
+   "assunto": "Setores da economia",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada etapa da cadeia produtiva (Coluna A) com o setor da economia (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Produção de matéria-prima",
+      "Transformação da matéria",
+      "Distribuição dos produtos"
+     ],
+     "colunaB": [
+      "Terciário",
+      "Primário",
+      "Secundário"
+     ],
+     "alternativas": [
+      "1-B, 2-C, 3-A",
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-A, 3-C"
+     ],
+     "correta": 0,
+     "explicacao": "1º produção de matéria-prima: primário (B). 2º transformação da matéria: secundário (C). 3º distribuição dos produtos: terciário (A)."
+    },
+    {
+     "enunciado": "Relacione cada setor (Coluna A) com a etapa da cadeia produtiva (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Setor primário",
+      "Setor secundário",
+      "Setor terciário"
+     ],
+     "colunaB": [
+      "transformação da matéria",
+      "distribuição dos produtos",
+      "produção de matéria-prima"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 1,
+     "explicacao": "O primário produz matéria-prima (C), o secundário transforma a matéria (A) e o terciário distribui os produtos (B)."
+    },
+    {
+     "enunciado": "Relacione cada etapa (Coluna A) com o setor responsável (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Distribuição dos produtos",
+      "Produção de matéria-prima",
+      "Transformação da matéria"
+     ],
+     "colunaB": [
+      "Primário",
+      "Secundário",
+      "Terciário"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 2,
+     "explicacao": "Distribuição: terciário (C). Matéria-prima: primário (A). Transformação: secundário (B)."
+    }
+   ]
+  },
+  {
+   "id": "ge-atividade-primario",
+   "tipo": "multipla_escolha",
+   "disciplina": "Geografia",
+   "assunto": "Setores da economia",
+   "variacoes": [
+    {
+     "enunciado": "Qual atividade pertence ao setor primário?",
+     "alternativas": [
+      "Fabricação de carros",
+      "Pesca",
+      "Comércio",
+      "Atendimento hospitalar"
+     ],
+     "correta": 1,
+     "explicacao": "A pesca retira recursos da natureza, por isso é do setor primário. Fabricar carros é secundário; comércio e atendimento hospitalar são terciários."
+    },
+    {
+     "enunciado": "Qual destas atividades retira recursos diretamente da natureza?",
+     "alternativas": [
+      "Pesca",
+      "Banco",
+      "Indústria de calçados",
+      "Escola"
+     ],
+     "correta": 0,
+     "explicacao": "Retirar recursos da natureza é característica do setor primário, como a pesca."
+    },
+    {
+     "enunciado": "Um pescador trabalha em qual setor da economia?",
+     "alternativas": [
+      "Secundário",
+      "Terciário",
+      "Nenhum dos setores",
+      "Primário"
+     ],
+     "correta": 3,
+     "explicacao": "A pesca é uma atividade do setor primário."
+    }
+   ]
+  },
+  {
+   "id": "ge-funcao-secundario",
+   "tipo": "multipla_escolha",
+   "disciplina": "Geografia",
+   "assunto": "Setores da economia",
+   "variacoes": [
+    {
+     "enunciado": "Qual é a função do setor secundário?",
+     "alternativas": [
+      "Transformar matérias-primas em produtos",
+      "Retirar recursos da natureza",
+      "Vender produtos e prestar serviços",
+      "Cuidar da saúde da população"
+     ],
+     "correta": 0,
+     "explicacao": "O setor secundário transforma matérias-primas em produtos."
+    },
+    {
+     "enunciado": "O que acontece no setor secundário?",
+     "alternativas": [
+      "Os recursos naturais são extraídos",
+      "As matérias-primas são transformadas em produtos",
+      "Os produtos são apenas vendidos",
+      "Os serviços são prestados"
+     ],
+     "correta": 1,
+     "explicacao": "No setor secundário, as matérias-primas viram produtos."
+    },
+    {
+     "enunciado": "Fabricar móveis a partir da madeira é exemplo de qual função do setor secundário?",
+     "alternativas": [
+      "Extrair recursos da natureza",
+      "Oferecer serviços de saúde",
+      "Transformar matéria-prima em produto",
+      "Distribuir produtos prontos"
+     ],
+     "correta": 2,
+     "explicacao": "A madeira é a matéria-prima e o móvel é o produto: isso é transformação, função do setor secundário."
+    }
+   ]
+  },
+  {
+   "id": "ge-setor-terciario",
+   "tipo": "multipla_escolha",
+   "disciplina": "Geografia",
+   "assunto": "Setores da economia",
+   "variacoes": [
+    {
+     "enunciado": "Qual setor engloba escolas, hospitais e supermercados?",
+     "alternativas": [
+      "Primário",
+      "Secundário",
+      "Terciário",
+      "Agrícola"
+     ],
+     "correta": 2,
+     "explicacao": "Escolas, hospitais e supermercados oferecem comércio e serviços: é o setor terciário."
+    },
+    {
+     "enunciado": "Qual setor oferece comércio e serviços à população?",
+     "alternativas": [
+      "Terciário",
+      "Primário",
+      "Secundário",
+      "Agrícola"
+     ],
+     "correta": 0,
+     "explicacao": "O setor terciário oferece comércio e serviços."
+    },
+    {
+     "enunciado": "Um supermercado e um hospital têm em comum o fato de pertencerem ao setor:",
+     "alternativas": [
+      "Primário",
+      "Secundário",
+      "Extrativista",
+      "Terciário"
+     ],
+     "correta": 3,
+     "explicacao": "Ambos prestam serviços ou fazem comércio, por isso são do setor terciário."
+    }
+   ]
+  },
+  {
+   "id": "ge-criacao-gado",
+   "tipo": "multipla_escolha",
+   "disciplina": "Geografia",
+   "assunto": "Setores da economia",
+   "variacoes": [
+    {
+     "enunciado": "A criação de gado pertence ao setor terciário?",
+     "alternativas": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "correta": 1,
+     "explicacao": "Falso. A criação de gado produz matéria-prima e pertence ao setor primário."
+    },
+    {
+     "enunciado": "A criação de gado pertence a qual setor da economia?",
+     "alternativas": [
+      "Primário",
+      "Secundário",
+      "Terciário",
+      "Nenhum, pois é uma atividade doméstica"
+     ],
+     "correta": 0,
+     "explicacao": "A criação de gado é atividade do setor primário."
+    },
+    {
+     "enunciado": "Qual afirmação sobre a criação de gado está correta?",
+     "alternativas": [
+      "É atividade do setor terciário, pois presta serviços",
+      "É atividade do setor primário, pois produz matéria-prima",
+      "É atividade do setor secundário, pois transforma o produto",
+      "Não pertence a nenhum setor"
+     ],
+     "correta": 1,
+     "explicacao": "A criação de gado fornece matéria-prima (como carne e leite), por isso é do setor primário."
+    }
+   ]
+  },
+  {
+   "id": "ge-tres-setores",
+   "tipo": "relacao",
+   "disciplina": "Geografia",
+   "assunto": "Setores da economia",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada setor da economia (Coluna A) com o que ele faz (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Primário",
+      "Secundário",
+      "Terciário"
+     ],
+     "colunaB": [
+      "oferece comércio e serviços",
+      "retira recursos da natureza",
+      "transforma matérias-primas"
+     ],
+     "alternativas": [
+      "1-B, 2-C, 3-A",
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-A, 3-C"
+     ],
+     "correta": 0,
+     "explicacao": "Primário: retira recursos da natureza (B). Secundário: transforma matérias-primas (C). Terciário: oferece comércio e serviços (A)."
+    },
+    {
+     "enunciado": "Relacione cada função (Coluna A) com o setor da economia (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Retira recursos da natureza",
+      "Transforma matérias-primas",
+      "Oferece comércio e serviços"
+     ],
+     "colunaB": [
+      "Secundário",
+      "Terciário",
+      "Primário"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 2,
+     "explicacao": "Retirar recursos da natureza: primário (C). Transformar matérias-primas: secundário (A). Comércio e serviços: terciário (B)."
+    },
+    {
+     "enunciado": "Relacione cada função (Coluna A) com o setor da economia (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Oferece comércio e serviços",
+      "Retira recursos da natureza",
+      "Transforma matérias-primas"
+     ],
+     "colunaB": [
+      "Secundário",
+      "Primário",
+      "Terciário"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 3,
+     "explicacao": "Comércio e serviços: terciário (C). Recursos da natureza: primário (B). Transformação: secundário (A)."
+    }
+   ]
+  },
+  {
+   "id": "ge-riscos-agropecuaria",
+   "tipo": "multipla_escolha",
+   "disciplina": "Geografia",
+   "assunto": "Modernização do campo e trabalho",
+   "variacoes": [
+    {
+     "enunciado": "Quais riscos ambientais estão relacionados à expansão da agropecuária em nosso país?",
+     "alternativas": [
+      "Desmatamento, contaminação dos corpos de água por agrotóxicos e poluição atmosférica",
+      "Aumento das florestas e redução do uso de agrotóxicos",
+      "Água mais limpa e ar mais puro",
+      "Nenhum risco ambiental"
+     ],
+     "correta": 0,
+     "explicacao": "A expansão da agropecuária está ligada ao desmatamento, à contaminação da água por agrotóxicos e à poluição atmosférica."
+    },
+    {
+     "enunciado": "A expansão da agropecuária pode levar à derrubada de florestas. Como se chama esse risco ambiental?",
+     "alternativas": [
+      "Reciclagem",
+      "Desmatamento",
+      "Economia circular",
+      "Urbanização"
+     ],
+     "correta": 1,
+     "explicacao": "Derrubar florestas é desmatamento, um dos riscos ambientais da expansão da agropecuária."
+    },
+    {
+     "enunciado": "O uso de agrotóxicos na agropecuária pode causar qual problema ambiental?",
+     "alternativas": [
+      "Aumento da biodiversidade",
+      "Redução da poluição do ar",
+      "Contaminação dos corpos de água",
+      "Aumento das chuvas"
+     ],
+     "correta": 2,
+     "explicacao": "Os agrotóxicos podem contaminar os rios e outros corpos de água."
+    }
+   ]
+  },
+  {
+   "id": "ge-segmento-servicos",
+   "tipo": "multipla_escolha",
+   "disciplina": "Geografia",
+   "assunto": "Setores da economia",
+   "variacoes": [
+    {
+     "enunciado": "Qual o segmento do setor terciário com maior dinamismo e infraestrutura no país?",
+     "alternativas": [
+      "Serviços",
+      "Pecuária",
+      "Mineração",
+      "Pesca"
+     ],
+     "correta": 0,
+     "explicacao": "O segmento de serviços é o mais dinâmico e com maior infraestrutura no setor terciário brasileiro."
+    },
+    {
+     "enunciado": "No setor terciário brasileiro, qual segmento tem mais dinamismo e infraestrutura?",
+     "alternativas": [
+      "Agricultura",
+      "Serviços",
+      "Extração de minério",
+      "Fabricação de carros"
+     ],
+     "correta": 1,
+     "explicacao": "É o segmento de serviços."
+    },
+    {
+     "enunciado": "O segmento de serviços é o mais dinâmico do setor terciário. Qual é um exemplo de serviço?",
+     "alternativas": [
+      "Pesca",
+      "Fabricação de carros",
+      "Atendimento hospitalar",
+      "Criação de gado"
+     ],
+     "correta": 2,
+     "explicacao": "O atendimento hospitalar é um serviço. As outras atividades são dos setores primário ou secundário."
+    }
+   ]
+  },
+  {
+   "id": "ge-trabalho-informal",
+   "tipo": "multipla_escolha",
+   "disciplina": "Geografia",
+   "assunto": "Modernização do campo e trabalho",
+   "variacoes": [
+    {
+     "enunciado": "Quais as consequências do aumento do trabalho informal no Brasil?",
+     "alternativas": [
+      "Perda de direitos trabalhistas",
+      "Mais férias pagas",
+      "Carteira assinada para todos",
+      "Maior segurança no emprego"
+     ],
+     "correta": 0,
+     "explicacao": "No trabalho informal, o trabalhador perde direitos trabalhistas."
+    },
+    {
+     "enunciado": "Qual problema costuma atingir quem trabalha na informalidade?",
+     "alternativas": [
+      "Ter todos os direitos trabalhistas garantidos",
+      "Não ter os direitos trabalhistas garantidos",
+      "Receber sempre mais que no trabalho formal",
+      "Ter carteira assinada"
+     ],
+     "correta": 1,
+     "explicacao": "A informalidade significa perda de direitos trabalhistas."
+    },
+    {
+     "enunciado": "O trabalho informal cresce no Brasil. Qual é uma consequência disso para o trabalhador?",
+     "alternativas": [
+      "Aumento da estabilidade",
+      "Mais proteção do governo",
+      "Perda de direitos trabalhistas",
+      "Redução da desigualdade"
+     ],
+     "correta": 2,
+     "explicacao": "A principal consequência é a perda de direitos trabalhistas."
+    }
+   ]
+  },
+  {
+   "id": "ge-economia-circular",
+   "tipo": "multipla_escolha",
+   "disciplina": "Geografia",
+   "assunto": "Economia circular",
+   "variacoes": [
+    {
+     "enunciado": "O que é economia circular?",
+     "alternativas": [
+      "Uma economia mais sustentável, que reaproveita a matéria-prima que antes era descartada",
+      "Uma economia que descarta tudo o que não usa",
+      "Uma economia baseada só na extração de recursos",
+      "Uma economia que só produz alimentos"
+     ],
+     "correta": 0,
+     "explicacao": "A economia circular é mais sustentável porque reaproveita a matéria-prima que antes era descartada."
+    },
+    {
+     "enunciado": "Na economia circular, o que acontece com aquilo que antes seria descartado?",
+     "alternativas": [
+      "É jogado fora",
+      "É reaproveitado como matéria-prima",
+      "É queimado",
+      "É exportado sem uso"
+     ],
+     "correta": 1,
+     "explicacao": "O que seria descartado volta a ser usado como matéria-prima."
+    },
+    {
+     "enunciado": "Por que a economia circular é considerada mais sustentável?",
+     "alternativas": [
+      "Porque produz mais lixo",
+      "Porque usa mais recursos da natureza",
+      "Porque reaproveita a matéria-prima que antes era descartada",
+      "Porque acaba com as indústrias"
+     ],
+     "correta": 2,
+     "explicacao": "Reaproveitar o que antes era descartado reduz o desperdício e o uso de recursos novos."
+    }
+   ]
+  },
+  {
+   "id": "ge-modernizacao-campo",
+   "tipo": "multipla_escolha",
+   "disciplina": "Geografia",
+   "assunto": "Modernização do campo e trabalho",
+   "variacoes": [
+    {
+     "enunciado": "Quais são consequências da modernização do campo?",
+     "alternativas": [
+      "Desemprego estrutural, migração, trabalho informal e substituição da agricultura familiar pelo agronegócio",
+      "Aumento de vagas para trabalhadores rurais e fim da migração",
+      "Fim do trabalho informal e crescimento da agricultura familiar",
+      "Redução da produção agrícola em todo o país"
+     ],
+     "correta": 0,
+     "explicacao": "A modernização do campo trouxe desemprego estrutural, migração, trabalho informal e a substituição da agricultura familiar pelo agronegócio."
+    },
+    {
+     "enunciado": "Com a modernização do campo, a agricultura familiar passou a ser substituída por quê?",
+     "alternativas": [
+      "Pelo extrativismo",
+      "Pelo agronegócio",
+      "Pela economia circular",
+      "Pelo comércio informal"
+     ],
+     "correta": 1,
+     "explicacao": "O agronegócio substituiu, em muitos lugares, a agricultura familiar."
+    },
+    {
+     "enunciado": "Muitas pessoas deixaram o campo e foram para as cidades por causa da modernização do campo. Como se chama esse deslocamento?",
+     "alternativas": [
+      "Reciclagem",
+      "Distribuição",
+      "Migração",
+      "Colheita"
+     ],
+     "correta": 2,
+     "explicacao": "A migração é uma das consequências da modernização do campo."
+    }
+   ]
+  },
+  {
+   "id": "hi-terras-comunais",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Sociedade feudal",
+   "variacoes": [
+    {
+     "enunciado": "O que eram as terras comunais?",
+     "alternativas": [
+      "Terras exclusivas do rei",
+      "Terras de uso coletivo dos camponeses",
+      "Terras usadas somente pelas mulheres",
+      "Terras pertencentes à igreja"
+     ],
+     "correta": 1,
+     "explicacao": "As terras comunais eram terras de uso coletivo dos camponeses."
+    },
+    {
+     "enunciado": "Como se chamam as terras de uso coletivo dos camponeses?",
+     "alternativas": [
+      "Terras comunais",
+      "Terras exclusivas do rei",
+      "Terras da igreja",
+      "Terras do senhor"
+     ],
+     "correta": 0,
+     "explicacao": "São as terras comunais."
+    },
+    {
+     "enunciado": "Qual característica define as terras comunais?",
+     "alternativas": [
+      "Pertenciam apenas ao rei",
+      "Só as mulheres podiam usá-las",
+      "Eram usadas coletivamente pelos camponeses",
+      "Eram propriedade da igreja"
+     ],
+     "correta": 2,
+     "explicacao": "Elas eram de uso coletivo dos camponeses."
+    }
+   ]
+  },
+  {
+   "id": "hi-corveia",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Sociedade feudal",
+   "variacoes": [
+    {
+     "enunciado": "O que era a corveia?",
+     "alternativas": [
+      "Um imposto pago em dinheiro",
+      "Um comércio entre senhores",
+      "Trabalho obrigatório dos servos na terra do senhor",
+      "Uma cerimônia religiosa"
+     ],
+     "correta": 2,
+     "explicacao": "A corveia era o trabalho obrigatório dos servos na terra do senhor. Era também uma forma de pagar pelo uso da terra."
+    },
+    {
+     "enunciado": "Como se chama o trabalho obrigatório que os servos realizavam nas terras do senhor?",
+     "alternativas": [
+      "Corveia",
+      "Talha",
+      "Banalidade",
+      "Vassalagem"
+     ],
+     "correta": 0,
+     "explicacao": "Esse trabalho obrigatório é a corveia. Era também uma forma de pagar pelo uso da terra."
+    },
+    {
+     "enunciado": "O que o servo cumpria ao realizar a corveia?",
+     "alternativas": [
+      "Pagamento de um imposto em dinheiro à igreja",
+      "Entrega de parte da colheita ao senhor",
+      "Uso do moinho do senhor",
+      "Trabalho obrigatório na terra do senhor"
+     ],
+     "correta": 3,
+     "explicacao": "Na corveia, o servo trabalhava de forma obrigatória na terra do senhor. A entrega de parte da colheita era a talha. Era também uma forma de pagar pelo uso da terra."
+    }
+   ]
+  },
+  {
+   "id": "hi-talha",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Sociedade feudal",
+   "variacoes": [
+    {
+     "enunciado": "O que era a talha?",
+     "alternativas": [
+      "Parte da produção entregue ao senhor",
+      "Trabalho realizado no castelo",
+      "Uso gratuito do moinho",
+      "Imposto pago somente pela igreja"
+     ],
+     "correta": 0,
+     "explicacao": "A talha era a parte da produção que o servo entregava ao senhor."
+    },
+    {
+     "enunciado": "Como se chamava a parte da produção que o servo entregava ao senhor?",
+     "alternativas": [
+      "Corveia",
+      "Talha",
+      "Vassalagem",
+      "Suserania"
+     ],
+     "correta": 1,
+     "explicacao": "Era a talha."
+    },
+    {
+     "enunciado": "Ao entregar ao senhor parte do que produzia, o servo estava pagando:",
+     "alternativas": [
+      "A corveia",
+      "A banalidade",
+      "A talha",
+      "O feudo"
+     ],
+     "correta": 2,
+     "explicacao": "Entregar parte da produção ao senhor era pagar a talha."
+    }
+   ]
+  },
+  {
+   "id": "hi-queda-roma",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Início e fim da Idade Média",
+   "variacoes": [
+    {
+     "enunciado": "Em que ano ocorreu a queda do Império Romano do Ocidente?",
+     "alternativas": [
+      "476",
+      "500",
+      "622",
+      "1453"
+     ],
+     "correta": 0,
+     "explicacao": "O Império Romano do Ocidente caiu em 476. Em 1453 os turcos-otomanos tomaram Constantinopla, o que marca o fim da Idade Média."
+    },
+    {
+     "enunciado": "A queda do Império Romano do Ocidente marca o início de qual período da história?",
+     "alternativas": [
+      "Antiguidade",
+      "Idade Moderna",
+      "Idade Média",
+      "Idade Contemporânea"
+     ],
+     "correta": 2,
+     "explicacao": "A queda do Império Romano do Ocidente (476) marca o início da Idade Média."
+    },
+    {
+     "enunciado": "O ano de 476 está associado a qual acontecimento?",
+     "alternativas": [
+      "A tomada de Constantinopla pelos turcos-otomanos",
+      "A queda do Império Romano do Ocidente",
+      "A Peste Negra",
+      "O surgimento dos burgos"
+     ],
+     "correta": 1,
+     "explicacao": "476 é o ano da queda do Império Romano do Ocidente."
+    }
+   ]
+  },
+  {
+   "id": "hi-sociedade-medieval",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Sociedade feudal",
+   "variacoes": [
+    {
+     "enunciado": "Qual era uma das principais características da sociedade medieval?",
+     "alternativas": [
+      "Igualdade entre todas as pessoas",
+      "Divisão em grupos sociais",
+      "Ausência de religião",
+      "Poder concentrado somente nos camponeses"
+     ],
+     "correta": 1,
+     "explicacao": "A sociedade medieval era dividida em grupos sociais."
+    },
+    {
+     "enunciado": "Como era organizada a sociedade medieval?",
+     "alternativas": [
+      "Dividida em grupos sociais, como clero, nobreza e servos",
+      "Igual para todos, sem diferenças",
+      "Sem nenhuma religião",
+      "Governada só pelos camponeses"
+     ],
+     "correta": 0,
+     "explicacao": "Ela era dividida em grupos sociais, como clero, nobreza e servos."
+    },
+    {
+     "enunciado": "Por que a sociedade medieval não era igualitária?",
+     "alternativas": [
+      "Porque todos tinham as mesmas terras",
+      "Porque a igreja não existia",
+      "Porque as pessoas se dividiam em grupos sociais, como clero, nobreza e servos",
+      "Porque só havia camponeses"
+     ],
+     "correta": 2,
+     "explicacao": "Cada grupo social tinha um papel e uma posição diferentes."
+    }
+   ]
+  },
+  {
+   "id": "hi-alto-clero",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Sociedade feudal",
+   "variacoes": [
+    {
+     "enunciado": "Quem fazia parte do alto clero?",
+     "alternativas": [
+      "Servos e camponeses",
+      "Reis e comerciantes",
+      "Bispos e abades",
+      "Artesãos e soldados"
+     ],
+     "correta": 2,
+     "explicacao": "O alto clero era formado por bispos e abades."
+    },
+    {
+     "enunciado": "Quem fazia parte do alto clero na Idade Média?",
+     "alternativas": [
+      "Bispos e abades",
+      "Servos e artesãos",
+      "Cavaleiros e reis",
+      "Comerciantes e burgueses"
+     ],
+     "correta": 0,
+     "explicacao": "Bispos e abades pertenciam ao alto clero."
+    },
+    {
+     "enunciado": "Os bispos e os abades pertenciam a qual grupo da igreja?",
+     "alternativas": [
+      "Burguesia",
+      "Servidão",
+      "Nobreza guerreira",
+      "Alto clero"
+     ],
+     "correta": 3,
+     "explicacao": "Eles faziam parte do alto clero."
+    }
+   ]
+  },
+  {
+   "id": "hi-servos-trabalho",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Sociedade feudal",
+   "variacoes": [
+    {
+     "enunciado": "Na sociedade feudal, quem trabalhava principalmente nas terras dos senhores?",
+     "alternativas": [
+      "Servos",
+      "Reis",
+      "Bispos",
+      "Cavaleiros"
+     ],
+     "correta": 0,
+     "explicacao": "Os servos trabalhavam principalmente nas terras dos senhores."
+    },
+    {
+     "enunciado": "Qual grupo trabalhava nas terras dos senhores feudais?",
+     "alternativas": [
+      "Os burgueses",
+      "Os servos",
+      "Os nobres",
+      "Os abades"
+     ],
+     "correta": 1,
+     "explicacao": "Eram os servos."
+    },
+    {
+     "enunciado": "Os servos tinham como principal ocupação:",
+     "alternativas": [
+      "Comandar o reino",
+      "Celebrar missas",
+      "Trabalhar nas terras do senhor feudal",
+      "Lutar como cavaleiros"
+     ],
+     "correta": 2,
+     "explicacao": "A principal ocupação dos servos era trabalhar nas terras do senhor feudal."
+    }
+   ]
+  },
+  {
+   "id": "hi-banalidades",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Sociedade feudal",
+   "variacoes": [
+    {
+     "enunciado": "O que eram as banalidades?",
+     "alternativas": [
+      "Taxas pagas pelos servos pelo uso de instalações do senhor, como moinho e forno",
+      "Parte da produção entregue ao senhor",
+      "Trabalho obrigatório nas terras do senhor",
+      "Impostos pagos só pela nobreza"
+     ],
+     "correta": 0,
+     "explicacao": "Banalidades eram taxas pagas pelos servos pelo uso de instalações do senhor, como o moinho e o forno. Em outras palavras: pagar para usar as ferramentas e as instalações do senhor."
+    },
+    {
+     "enunciado": "Os servos pagavam taxas para usar o moinho e o forno do senhor. Como se chamavam essas taxas?",
+     "alternativas": [
+      "Corveia",
+      "Banalidades",
+      "Talha",
+      "Feudo"
+     ],
+     "correta": 1,
+     "explicacao": "Eram as banalidades. Em outras palavras: pagar para usar as ferramentas e as instalações do senhor."
+    },
+    {
+     "enunciado": "Qual destas obrigações dos servos era paga pelo uso de instalações do senhor?",
+     "alternativas": [
+      "Talha",
+      "Corveia",
+      "Banalidade",
+      "Fidelidade"
+     ],
+     "correta": 2,
+     "explicacao": "A banalidade era a taxa pelo uso de instalações do senhor. Em outras palavras: pagar para usar as ferramentas e as instalações do senhor."
+    }
+   ]
+  },
+  {
+   "id": "hi-suserano-vassalo",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Sociedade feudal",
+   "variacoes": [
+    {
+     "enunciado": "Qual alternativa explica corretamente a relação entre suserano e vassalo?",
+     "alternativas": [
+      "O suserano concedia um benefício (feudo) ao vassalo, que prometia fidelidade e serviços",
+      "O vassalo concedia terras ao suserano, que prometia fidelidade",
+      "Suserano e vassalo eram inimigos e não faziam acordos",
+      "O suserano trabalhava nas terras do vassalo"
+     ],
+     "correta": 0,
+     "explicacao": "O suserano dava um benefício (feudo) ao vassalo, e o vassalo prometia fidelidade e serviços."
+    },
+    {
+     "enunciado": "O que o vassalo prometia ao suserano em troca do benefício recebido?",
+     "alternativas": [
+      "Terras e castelos",
+      "Fidelidade e serviços",
+      "Dinheiro e joias",
+      "Nada"
+     ],
+     "correta": 1,
+     "explicacao": "O vassalo prometia fidelidade e serviços."
+    },
+    {
+     "enunciado": "Na relação entre suserano e vassalo, quem concedia o benefício?",
+     "alternativas": [
+      "O vassalo",
+      "O servo",
+      "O suserano",
+      "O burguês"
+     ],
+     "correta": 2,
+     "explicacao": "Quem concedia o benefício (o feudo) era o suserano."
+    }
+   ]
+  },
+  {
+   "id": "hi-importancia-igreja",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Igreja medieval",
+   "variacoes": [
+    {
+     "enunciado": "Qual era a importância da igreja na sociedade medieval?",
+     "alternativas": [
+      "Tinha grande influência religiosa, política, econômica e social",
+      "Não tinha influência alguma",
+      "Influenciava só a religião",
+      "Só cuidava dos castelos"
+     ],
+     "correta": 0,
+     "explicacao": "A igreja tinha grande influência religiosa, política, econômica e social."
+    },
+    {
+     "enunciado": "Quais áreas da vida medieval a igreja influenciava?",
+     "alternativas": [
+      "Só a vida social",
+      "A religião, a política, a economia e a vida social",
+      "Apenas o comércio",
+      "Nenhuma delas"
+     ],
+     "correta": 1,
+     "explicacao": "A influência da igreja era religiosa, política, econômica e social."
+    },
+    {
+     "enunciado": "Por que a igreja era tão importante na Idade Média?",
+     "alternativas": [
+      "Porque era um grupo sem poder",
+      "Porque só existiam igrejas pequenas",
+      "Porque tinha grande influência religiosa, política, econômica e social",
+      "Porque proibia todos os grupos de trabalhar"
+     ],
+     "correta": 2,
+     "explicacao": "A igreja era importante por sua grande influência em várias áreas da sociedade."
+    }
+   ]
+  },
+  {
+   "id": "hi-inicio-fim-idade-media",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Início e fim da Idade Média",
+   "variacoes": [
+    {
+     "enunciado": "O que marca o início e o fim da Idade Média?",
+     "alternativas": [
+      "Início: queda do Império Romano do Ocidente; fim: tomada de Constantinopla pelos turcos-otomanos",
+      "Início: tomada de Constantinopla; fim: queda do Império Romano do Ocidente",
+      "Início: Peste Negra; fim: surgimento da burguesia",
+      "Início: invenção do feudo; fim: fim da igreja"
+     ],
+     "correta": 0,
+     "explicacao": "A Idade Média começa com a queda do Império Romano do Ocidente (476) e termina com a tomada de Constantinopla pelos turcos-otomanos (1453)."
+    },
+    {
+     "enunciado": "Qual acontecimento marca o fim da Idade Média?",
+     "alternativas": [
+      "A queda do Império Romano do Ocidente",
+      "A tomada de Constantinopla pelos turcos-otomanos",
+      "A Peste Negra",
+      "O surgimento da burguesia"
+     ],
+     "correta": 1,
+     "explicacao": "O fim da Idade Média é marcado pela tomada de Constantinopla pelos turcos-otomanos."
+    },
+    {
+     "enunciado": "Qual acontecimento marca o início da Idade Média?",
+     "alternativas": [
+      "A tomada de Constantinopla pelos turcos-otomanos",
+      "A Peste Negra",
+      "A queda do Império Romano do Ocidente",
+      "O surgimento dos burgos"
+     ],
+     "correta": 2,
+     "explicacao": "A Idade Média começa com a queda do Império Romano do Ocidente."
+    }
+   ]
+  },
+  {
+   "id": "hi-tres-grupos",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Sociedade feudal",
+   "variacoes": [
+    {
+     "enunciado": "Quais eram os 3 principais grupos que habitavam a Idade Média?",
+     "alternativas": [
+      "Clero, nobreza e servos",
+      "Reis, escravos e marinheiros",
+      "Gregos, romanos e egípcios",
+      "Burguesia, operários e industriais"
+     ],
+     "correta": 0,
+     "explicacao": "Os três principais grupos eram o clero, a nobreza e os servos."
+    },
+    {
+     "enunciado": "Qual alternativa traz os três principais grupos sociais da Idade Média?",
+     "alternativas": [
+      "Nobreza, escravos e soldados",
+      "Clero, nobreza e servos",
+      "Clero, burguesia e operários",
+      "Reis, artistas e médicos"
+     ],
+     "correta": 1,
+     "explicacao": "Clero, nobreza e servos."
+    },
+    {
+     "enunciado": "Bispos, senhores feudais e servos pertenciam, respectivamente, a quais grupos?",
+     "alternativas": [
+      "Nobreza, clero e servos",
+      "Servos, nobreza e clero",
+      "Clero, nobreza e servos",
+      "Clero, servos e nobreza"
+     ],
+     "correta": 2,
+     "explicacao": "Bispos: clero. Senhores feudais: nobreza. Servos: servos."
+    }
+   ]
+  },
+  {
+   "id": "hi-feudalismo",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Sociedade feudal",
+   "variacoes": [
+    {
+     "enunciado": "Qual alternativa traz duas características do feudalismo?",
+     "alternativas": [
+      "Suserania e vassalagem",
+      "Democracia e voto",
+      "Industrialização e capitalismo",
+      "Escravidão e república"
+     ],
+     "correta": 0,
+     "explicacao": "Suserania e vassalagem são características do feudalismo."
+    },
+    {
+     "enunciado": "O feudalismo se baseava em relações de:",
+     "alternativas": [
+      "Voto e eleição",
+      "Suserania e vassalagem",
+      "Máquinas e fábricas",
+      "Colônias e comércio marítimo"
+     ],
+     "correta": 1,
+     "explicacao": "As relações de suserania e vassalagem eram a base do feudalismo."
+    },
+    {
+     "enunciado": "Qual destas é uma característica do feudalismo?",
+     "alternativas": [
+      "Industrialização",
+      "Democracia",
+      "Suserania",
+      "Capitalismo moderno"
+     ],
+     "correta": 2,
+     "explicacao": "A suserania é uma característica do feudalismo."
+    }
+   ]
+  },
+  {
+   "id": "hi-obrigacoes-servos",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Sociedade feudal",
+   "variacoes": [
+    {
+     "enunciado": "Quais eram as obrigações dos servos?",
+     "alternativas": [
+      "Trabalhar nas terras do senhor feudal",
+      "Comandar os exércitos",
+      "Governar os reinos",
+      "Celebrar missas"
+     ],
+     "correta": 0,
+     "explicacao": "Os servos tinham a obrigação de trabalhar nas terras do senhor feudal."
+    },
+    {
+     "enunciado": "O que o servo devia ao senhor feudal?",
+     "alternativas": [
+      "Fidelidade militar em guerras ao rei",
+      "Trabalho nas terras do senhor, parte da produção e taxas",
+      "Orações diárias na igreja",
+      "Nenhuma obrigação"
+     ],
+     "correta": 1,
+     "explicacao": "O servo trabalhava nas terras do senhor (corveia), entregava parte da produção (talha) e pagava taxas (banalidades)."
+    },
+    {
+     "enunciado": "Qual destas era uma obrigação dos servos?",
+     "alternativas": [
+      "Conceder feudos aos vassalos",
+      "Receber a talha",
+      "Trabalhar nas terras do senhor",
+      "Cobrar banalidades"
+     ],
+     "correta": 2,
+     "explicacao": "Quem trabalhava nas terras do senhor eram os servos. Receber talha e cobrar banalidades eram direitos do senhor."
+    }
+   ]
+  },
+  {
+   "id": "hi-igreja-poder",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Igreja medieval",
+   "variacoes": [
+    {
+     "enunciado": "A Igreja Católica exercia qual poder?",
+     "alternativas": [
+      "Poder religioso, político, econômico, social e cultural",
+      "Somente poder religioso",
+      "Nenhum poder",
+      "Apenas poder militar"
+     ],
+     "correta": 0,
+     "explicacao": "A Igreja Católica exercia poder religioso, político, econômico, social e cultural."
+    },
+    {
+     "enunciado": "Além do poder religioso, a Igreja Católica também exercia poder:",
+     "alternativas": [
+      "Apenas esportivo",
+      "Político, econômico, social e cultural",
+      "Apenas científico",
+      "Nenhum outro"
+     ],
+     "correta": 1,
+     "explicacao": "Também político, econômico, social e cultural."
+    },
+    {
+     "enunciado": "Qual afirmação sobre a Igreja Católica medieval está correta?",
+     "alternativas": [
+      "Só se ocupava de assuntos religiosos",
+      "Era dependente dos camponeses",
+      "Exercia poder religioso, político, econômico, social e cultural",
+      "Não tinha nenhuma influência"
+     ],
+     "correta": 2,
+     "explicacao": "A Igreja tinha poder em várias áreas, não só na religião."
+    }
+   ]
+  },
+  {
+   "id": "hi-burgueses",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Burguesia, comércio e Peste Negra",
+   "variacoes": [
+    {
+     "enunciado": "A burguesia surgiu a partir das feiras e do comércio. Quem eram os burgueses?",
+     "alternativas": [
+      "Moradores dos burgos, pequenas cidades ou centros comerciais",
+      "Servos que trabalhavam no campo",
+      "Bispos e abades",
+      "Cavaleiros do rei"
+     ],
+     "correta": 0,
+     "explicacao": "Os burgueses eram os moradores dos burgos, pequenas cidades ou centros comerciais."
+    },
+    {
+     "enunciado": "Os burgueses eram moradores de quê?",
+     "alternativas": [
+      "Dos castelos feudais",
+      "Dos burgos, pequenas cidades ou centros comerciais",
+      "Dos mosteiros",
+      "Das terras comunais"
+     ],
+     "correta": 1,
+     "explicacao": "Eram moradores dos burgos."
+    },
+    {
+     "enunciado": "A burguesia surgiu a partir de quê?",
+     "alternativas": [
+      "Da corveia",
+      "Da talha",
+      "Das feiras e do comércio",
+      "Dos mosteiros"
+     ],
+     "correta": 2,
+     "explicacao": "A burguesia surgiu a partir das feiras e do comércio."
+    }
+   ]
+  },
+  {
+   "id": "hi-peste-negra",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Burguesia, comércio e Peste Negra",
+   "variacoes": [
+    {
+     "enunciado": "Quais foram as consequências da Peste Negra?",
+     "alternativas": [
+      "Colapso demográfico: perda de um terço a metade da população europeia no século XIV",
+      "Crescimento rápido da população europeia",
+      "Fim imediato da Igreja Católica",
+      "Nenhuma mudança na Europa"
+     ],
+     "correta": 0,
+     "explicacao": "A Peste Negra causou um colapso demográfico, com a perda de um terço a metade da população europeia no século XIV."
+    },
+    {
+     "enunciado": "Em qual século ocorreu a Peste Negra na Europa?",
+     "alternativas": [
+      "Século V",
+      "Século XIV",
+      "Século XVIII",
+      "Século XX"
+     ],
+     "correta": 1,
+     "explicacao": "A Peste Negra ocorreu no século XIV."
+    },
+    {
+     "enunciado": "Qual parte da população europeia foi perdida por causa da Peste Negra?",
+     "alternativas": [
+      "Menos de 1%",
+      "Toda a população",
+      "De um terço até a metade",
+      "Só os nobres"
+     ],
+     "correta": 2,
+     "explicacao": "A população europeia diminuiu de um terço até a metade."
+    }
+   ]
+  },
+  {
+   "id": "hi-comercio-medieval",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Burguesia, comércio e Peste Negra",
+   "variacoes": [
+    {
+     "enunciado": "Como surgiu o comércio na Idade Média?",
+     "alternativas": [
+      "Impulsionado pelo excedente agrícola",
+      "Pela proibição da produção agrícola",
+      "Pela queda da produção agrícola",
+      "Pela Peste Negra"
+     ],
+     "correta": 0,
+     "explicacao": "O comércio foi impulsionado pelo excedente agrícola."
+    },
+    {
+     "enunciado": "O que impulsionou o comércio na Idade Média?",
+     "alternativas": [
+      "A falta de alimentos",
+      "O excedente agrícola",
+      "A Peste Negra",
+      "A corveia"
+     ],
+     "correta": 1,
+     "explicacao": "O excedente agrícola, isto é, a produção que sobrava, impulsionou o comércio."
+    },
+    {
+     "enunciado": "Quando passou a sobrar produção agrícola, o que isso gerou?",
+     "alternativas": [
+      "A produção parou",
+      "Os burgos desapareceram",
+      "O excedente agrícola impulsionou o comércio",
+      "A igreja deixou de existir"
+     ],
+     "correta": 2,
+     "explicacao": "O excedente agrícola impulsionou o comércio na Idade Média."
+    }
+   ]
+  },
+  {
+   "id": "hi-obrigacoes-relacao",
+   "tipo": "relacao",
+   "disciplina": "História",
+   "assunto": "Sociedade feudal",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada obrigação dos servos (Coluna A) com a sua descrição (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Corveia",
+      "Talha",
+      "Banalidades"
+     ],
+     "colunaB": [
+      "parte da produção entregue ao senhor",
+      "taxas pelo uso do moinho e do forno do senhor",
+      "trabalho obrigatório dos servos na terra do senhor"
+     ],
+     "alternativas": [
+      "1-C, 2-A, 3-B",
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 0,
+     "explicacao": "Corveia: trabalho obrigatório na terra do senhor (C). Talha: parte da produção (A). Banalidades: taxas pelo uso de moinho e forno (B)."
+    },
+    {
+     "enunciado": "Relacione cada descrição (Coluna A) com a obrigação dos servos (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Trabalho obrigatório na terra do senhor",
+      "Taxa pelo uso do moinho",
+      "Parte da produção entregue ao senhor"
+     ],
+     "colunaB": [
+      "Talha",
+      "Corveia",
+      "Banalidades"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 1,
+     "explicacao": "Trabalho obrigatório: corveia (B). Taxa pelo moinho: banalidade (C). Parte da produção: talha (A)."
+    },
+    {
+     "enunciado": "Relacione cada obrigação (Coluna A) com a sua descrição (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Talha",
+      "Banalidades",
+      "Corveia"
+     ],
+     "colunaB": [
+      "trabalho obrigatório na terra do senhor",
+      "parte da produção entregue ao senhor",
+      "taxas pelo uso das instalações do senhor"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 2,
+     "explicacao": "Talha: parte da produção (B). Banalidades: taxas pelo uso das instalações (C). Corveia: trabalho obrigatório (A)."
+    }
+   ]
+  },
+  {
+   "id": "hi-manso-relacao",
+   "tipo": "relacao",
+   "disciplina": "História",
+   "assunto": "Sociedade feudal",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada área do feudo (Coluna A) com a sua descrição (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Manso senhorial",
+      "Manso servil",
+      "Terras comunais"
+     ],
+     "colunaB": [
+      "área do feudo destinada ao uso dos servos para a sua própria subsistência",
+      "área de uso coletivo nos feudos medievais",
+      "parte do feudo de uso exclusivo do senhor feudal"
+     ],
+     "alternativas": [
+      "1-C, 2-A, 3-B",
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 0,
+     "explicacao": "O manso senhorial era de uso exclusivo do senhor (C). O manso servil era usado pelos servos para a própria subsistência (A). As terras comunais eram de uso coletivo (B)."
+    },
+    {
+     "enunciado": "Relacione cada descrição (Coluna A) com a área do feudo (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Terra em que o camponês trabalha para o dono",
+      "Terra em que o servo trabalha para si",
+      "Terras de todos"
+     ],
+     "colunaB": [
+      "Terras comunais",
+      "Manso servil",
+      "Manso senhorial"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A",
+      "1-C, 2-A, 3-B"
+     ],
+     "correta": 2,
+     "explicacao": "Trabalhar para o dono: manso senhorial (C). Trabalhar para si: manso servil (B). Terras de todos: terras comunais (A)."
+    },
+    {
+     "enunciado": "Relacione cada área do feudo (Coluna A) com o seu uso (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Terras comunais",
+      "Manso servil",
+      "Manso senhorial"
+     ],
+     "colunaB": [
+      "uso dos servos para a sua subsistência",
+      "uso coletivo",
+      "uso exclusivo do senhor feudal"
+     ],
+     "alternativas": [
+      "1-C, 2-B, 3-A",
+      "1-A, 2-B, 3-C",
+      "1-B, 2-A, 3-C",
+      "1-C, 2-A, 3-B"
+     ],
+     "correta": 2,
+     "explicacao": "Terras comunais: uso coletivo (B). Manso servil: subsistência dos servos (A). Manso senhorial: uso exclusivo do senhor (C)."
+    }
+   ]
+  },
+  {
+   "id": "hi-barbaros",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Início e fim da Idade Média",
+   "variacoes": [
+    {
+     "enunciado": "Quem eram os bárbaros?",
+     "alternativas": [
+      "Todos os povos estrangeiros que não falavam o idioma dos romanos nem compartilhavam da sua cultura",
+      "Os cavaleiros do rei",
+      "Os servos das terras do senhor",
+      "Os comerciantes dos burgos"
+     ],
+     "correta": 0,
+     "explicacao": "Para os romanos, bárbaros eram os povos estrangeiros que não falavam o seu idioma e não compartilhavam da sua cultura."
+    },
+    {
+     "enunciado": "Para os romanos, bárbaro era quem:",
+     "alternativas": [
+      "Trabalhava nas terras do senhor",
+      "Era estrangeiro e não falava o idioma nem compartilhava da cultura romana",
+      "Morava nos burgos",
+      "Era bispo ou abade"
+     ],
+     "correta": 1,
+     "explicacao": "Bárbaros eram os povos estrangeiros, de idioma e cultura diferentes dos romanos."
+    },
+    {
+     "enunciado": "Os povos bárbaros eram chamados assim porque:",
+     "alternativas": [
+      "Moravam em castelos",
+      "Eram padres",
+      "Não falavam o idioma nem compartilhavam da cultura dos romanos",
+      "Viviam nos burgos"
+     ],
+     "correta": 2,
+     "explicacao": "O termo vem do ponto de vista dos romanos: bárbaro era o estrangeiro, de outra língua e outra cultura."
+    }
+   ]
+  },
+  {
+   "id": "hi-fidelidade",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Sociedade feudal",
+   "variacoes": [
+    {
+     "enunciado": "O que era o processo de fidelidade entre suserano e vassalo?",
+     "alternativas": [
+      "O vassalo prometia lealdade e serviços ao suserano, que lhe dava um feudo e proteção",
+      "O servo pagava a talha ao senhor",
+      "O rei vendia terras aos burgueses",
+      "O bispo escolhia os servos de cada feudo"
+     ],
+     "correta": 0,
+     "explicacao": "O vassalo prometia fidelidade e serviços, e o suserano concedia um benefício (o feudo) e proteção."
+    },
+    {
+     "enunciado": "Quem prometia fidelidade na relação entre suserano e vassalo?",
+     "alternativas": [
+      "O suserano",
+      "O vassalo",
+      "O servo",
+      "O burguês"
+     ],
+     "correta": 1,
+     "explicacao": "Era o vassalo quem prometia fidelidade e serviços ao suserano."
+    },
+    {
+     "enunciado": "Em troca da fidelidade do vassalo, o suserano oferecia:",
+     "alternativas": [
+      "Apenas dinheiro",
+      "A liberdade de ser rei",
+      "Um feudo e proteção jurídica e militar",
+      "Nada, pois a relação era só do vassalo"
+     ],
+     "correta": 2,
+     "explicacao": "O suserano doava um bem (o feudo) e prometia proteção jurídica e militar."
+    }
+   ]
+  },
+  {
+   "id": "hi-suserano-vassalo-relacao",
+   "tipo": "relacao",
+   "disciplina": "História",
+   "assunto": "Sociedade feudal",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada personagem do feudalismo (Coluna A) com o seu papel (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Suserano",
+      "Vassalo",
+      "Servo"
+     ],
+     "colunaB": [
+      "recebia o benefício e se comprometia a prestar apoio militar e financeiro ao suserano",
+      "trabalhava nas terras do senhor feudal",
+      "senhor mais poderoso, que doava um bem e prometia proteção jurídica e militar"
+     ],
+     "alternativas": [
+      "1-C, 2-A, 3-B",
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 0,
+     "explicacao": "O suserano doava o bem e protegia (C). O vassalo recebia o benefício e prestava apoio (A). O servo trabalhava nas terras do senhor (B)."
+    },
+    {
+     "enunciado": "Relacione cada papel (Coluna A) com o personagem do feudalismo (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Doava o benefício e prometia proteção",
+      "Recebia o benefício e prestava apoio militar e financeiro",
+      "Trabalhava nas terras do senhor"
+     ],
+     "colunaB": [
+      "Servo",
+      "Suserano",
+      "Vassalo"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-C, 3-A",
+      "1-B, 2-A, 3-C"
+     ],
+     "correta": 2,
+     "explicacao": "Quem doava e protegia era o suserano (B). Quem recebia e prestava apoio era o vassalo (C). Quem trabalhava na terra era o servo (A)."
+    },
+    {
+     "enunciado": "Relacione cada personagem (Coluna A) com o que ele fazia (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Vassalo",
+      "Servo",
+      "Suserano"
+     ],
+     "colunaB": [
+      "trabalhar nas terras do senhor",
+      "doar um bem e prometer proteção",
+      "receber um benefício e dar apoio militar e financeiro"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 2,
+     "explicacao": "Vassalo: recebia o benefício e dava apoio (C). Servo: trabalhava na terra do senhor (A). Suserano: doava o bem e protegia (B)."
+    }
+   ]
+  },
+  {
+   "id": "hi-alto-baixo-clero",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Igreja medieval",
+   "variacoes": [
+    {
+     "enunciado": "Qual é a diferença entre alto clero e baixo clero?",
+     "alternativas": [
+      "Alto clero: constituído pelos bispos; baixo clero: representado pelos párocos",
+      "Alto clero: representado pelos párocos; baixo clero: constituído pelos bispos",
+      "Alto clero: os servos; baixo clero: os nobres",
+      "Alto clero: os reis; baixo clero: os soldados"
+     ],
+     "correta": 0,
+     "explicacao": "O alto clero era constituído pelos bispos, e o baixo clero era representado pelos párocos."
+    },
+    {
+     "enunciado": "Quem representava o baixo clero?",
+     "alternativas": [
+      "Os bispos",
+      "Os párocos",
+      "Os reis",
+      "Os cavaleiros"
+     ],
+     "correta": 1,
+     "explicacao": "O baixo clero era representado pelos párocos."
+    },
+    {
+     "enunciado": "Quem constituía o alto clero?",
+     "alternativas": [
+      "Os párocos",
+      "Os servos",
+      "Os bispos",
+      "Os burgueses"
+     ],
+     "correta": 2,
+     "explicacao": "O alto clero era constituído pelos bispos."
+    }
+   ]
+  },
+  {
+   "id": "hi-piramide-social",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Sociedade feudal",
+   "variacoes": [
+    {
+     "enunciado": "Na pirâmide social da Idade Média, do topo para a base, quais eram os grupos?",
+     "alternativas": [
+      "Clero, nobreza e camponeses (servos)",
+      "Servos, nobreza e clero",
+      "Nobreza, servos e clero",
+      "Reis, burgueses e servos"
+     ],
+     "correta": 0,
+     "explicacao": "No topo ficava o clero, no meio a nobreza e na base os camponeses (servos)."
+    },
+    {
+     "enunciado": "Quem ficava na base da pirâmide social medieval?",
+     "alternativas": [
+      "O clero",
+      "Os camponeses (servos)",
+      "A nobreza",
+      "Os bispos"
+     ],
+     "correta": 1,
+     "explicacao": "Os camponeses (servos) ficavam na base."
+    },
+    {
+     "enunciado": "Segundo a pirâmide social das anotações, quem ocupava o topo?",
+     "alternativas": [
+      "Os servos",
+      "Os burgueses",
+      "O clero",
+      "Os artesãos"
+     ],
+     "correta": 2,
+     "explicacao": "O clero ocupava o topo, seguido da nobreza e dos camponeses (servos)."
+    }
+   ]
+  },
+  {
+   "id": "hi-alta-baixa-idade-media",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Início e fim da Idade Média",
+   "variacoes": [
+    {
+     "enunciado": "A Idade Média costuma ser dividida em quais períodos?",
+     "alternativas": [
+      "Alta Idade Média e Baixa Idade Média",
+      "Idade Antiga e Idade Moderna",
+      "Pré-História e Antiguidade",
+      "Primeira e Segunda Idade Média"
+     ],
+     "correta": 0,
+     "explicacao": "A Idade Média é dividida em Alta Idade Média e Baixa Idade Média."
+    },
+    {
+     "enunciado": "A Idade Média começa em 476 d.C. com a queda de qual império?",
+     "alternativas": [
+      "Império Romano do Oriente",
+      "Império Romano do Ocidente",
+      "Império Otomano",
+      "Império Egípcio"
+     ],
+     "correta": 1,
+     "explicacao": "476 d.C. é o ano da queda de Roma, o Império Romano do Ocidente, que marca o início da Idade Média."
+    },
+    {
+     "enunciado": "A queda de Roma, em 476 d.C., marca qual momento da Idade Média?",
+     "alternativas": [
+      "O meio",
+      "O fim",
+      "O início",
+      "Nenhum momento"
+     ],
+     "correta": 2,
+     "explicacao": "A queda de Roma (476 d.C.) marca o início da Idade Média."
+    }
+   ]
+  },
+  {
+   "id": "hi-migracao-rural",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Início e fim da Idade Média",
+   "variacoes": [
+    {
+     "enunciado": "Depois da queda de Roma, em que direção ocorreu a migração das pessoas?",
+     "alternativas": [
+      "Da zona urbana para a zona rural",
+      "Da zona rural para a zona urbana",
+      "Da Europa para a América",
+      "Dos burgos para os castelos reais"
+     ],
+     "correta": 0,
+     "explicacao": "A migração foi da zona urbana para a zona rural, o que ajudou na formação do feudalismo."
+    },
+    {
+     "enunciado": "No início da Idade Média, as pessoas deixaram as cidades e foram viver:",
+     "alternativas": [
+      "Nos burgos comerciais",
+      "No campo (zona rural)",
+      "Em outro continente",
+      "Nos mosteiros apenas"
+     ],
+     "correta": 1,
+     "explicacao": "Houve migração da zona urbana para a zona rural."
+    },
+    {
+     "enunciado": "A migração da zona urbana para a zona rural levou à formação de qual sistema?",
+     "alternativas": [
+      "Capitalismo",
+      "Democracia",
+      "Feudalismo",
+      "Socialismo"
+     ],
+     "correta": 2,
+     "explicacao": "Com a vida concentrada no campo, formou-se o feudalismo."
+    }
+   ]
+  },
+  {
+   "id": "hi-feudo",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Sociedade feudal",
+   "variacoes": [
+    {
+     "enunciado": "A formação do feudalismo está ligada a qual palavra?",
+     "alternativas": [
+      "Feudo",
+      "Fábrica",
+      "Feira",
+      "Foro"
+     ],
+     "correta": 0,
+     "explicacao": "Feudalismo vem de feudo, o benefício concedido pelo suserano ao vassalo."
+    },
+    {
+     "enunciado": "O que era o feudo?",
+     "alternativas": [
+      "Um imposto pago à igreja",
+      "O benefício (as terras) concedido pelo suserano ao vassalo",
+      "Uma cidade comercial",
+      "Uma moeda medieval"
+     ],
+     "correta": 1,
+     "explicacao": "O feudo era o benefício que o suserano concedia ao vassalo, que prometia fidelidade e serviços."
+    },
+    {
+     "enunciado": "O feudalismo recebe esse nome por causa dos:",
+     "alternativas": [
+      "Burgos",
+      "Bárbaros",
+      "Feudos",
+      "Mosteiros"
+     ],
+     "correta": 2,
+     "explicacao": "A palavra feudalismo vem de feudo."
+    }
+   ]
+  },
+  {
+   "id": "hi-igreja-instituicao",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Igreja medieval",
+   "variacoes": [
+    {
+     "enunciado": "Qual era a instituição mais importante da Idade Média?",
+     "alternativas": [
+      "A Igreja Católica",
+      "A burguesia",
+      "Os burgos",
+      "O comércio"
+     ],
+     "correta": 0,
+     "explicacao": "A Igreja Católica era a instituição mais importante da Idade Média."
+    },
+    {
+     "enunciado": "Segundo as anotações de aula, o rei só era rei com a ajuda de quem?",
+     "alternativas": [
+      "Dos servos",
+      "Da Igreja Católica",
+      "Dos burgueses",
+      "Dos bárbaros"
+     ],
+     "correta": 1,
+     "explicacao": "O rei só era rei com a ajuda da Igreja Católica, o que mostra o poder da Igreja."
+    },
+    {
+     "enunciado": "O que mostra a importância da Igreja Católica na Idade Média?",
+     "alternativas": [
+      "A Igreja era um grupo sem influência",
+      "A Igreja só cuidava das terras comunais",
+      "O rei só era rei com a ajuda da Igreja",
+      "Os reis não precisavam da Igreja"
+     ],
+     "correta": 2,
+     "explicacao": "A Igreja era tão importante que o rei só era rei com a sua ajuda."
+    }
+   ]
+  },
+  {
+   "id": "hi-mao-morta",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Sociedade feudal",
+   "variacoes": [
+    {
+     "enunciado": "O que era a mão-morta?",
+     "alternativas": [
+      "Uma taxa paga ao senhor quando um servo morria (pagar para enterrar)",
+      "O trabalho obrigatório na terra do senhor",
+      "A taxa pelo uso do moinho",
+      "A parte da produção entregue ao senhor"
+     ],
+     "correta": 0,
+     "explicacao": "A mão-morta era uma obrigação ligada à morte do servo: pagar ao senhor para enterrar."
+    },
+    {
+     "enunciado": "Qual obrigação do servo estava ligada à morte?",
+     "alternativas": [
+      "Talha",
+      "Mão-morta",
+      "Corveia",
+      "Banalidade"
+     ],
+     "correta": 1,
+     "explicacao": "É a mão-morta: pagar para enterrar."
+    },
+    {
+     "enunciado": "O servo pagava a mão-morta para:",
+     "alternativas": [
+      "Usar o forno do senhor",
+      "Trabalhar na terra do senhor",
+      "Enterrar",
+      "Entregar parte da colheita"
+     ],
+     "correta": 2,
+     "explicacao": "A mão-morta era o pagamento para enterrar."
+    }
+   ]
+  },
+  {
+   "id": "hi-corveia-terra",
+   "tipo": "multipla_escolha",
+   "disciplina": "História",
+   "assunto": "Sociedade feudal",
+   "variacoes": [
+    {
+     "enunciado": "Segundo as anotações de aula, a corveia era uma forma de:",
+     "alternativas": [
+      "Pagar pelo uso da terra, trabalhando nas terras do senhor",
+      "Pagar à igreja em dinheiro",
+      "Usar as ferramentas do senhor",
+      "Entregar parte da produção"
+     ],
+     "correta": 0,
+     "explicacao": "A corveia era o trabalho obrigatório do servo nas terras do senhor, uma forma de pagar pela terra."
+    },
+    {
+     "enunciado": "O servo trabalhava de graça nas terras do senhor (corveia). Em troca de quê?",
+     "alternativas": [
+      "De moedas de ouro",
+      "Do direito de usar a terra",
+      "Da liberdade",
+      "De um título de nobreza"
+     ],
+     "correta": 1,
+     "explicacao": "A corveia era uma forma de pagar pelo uso da terra."
+    },
+    {
+     "enunciado": "No manso senhorial, quem trabalhava de forma obrigatória e gratuita, por causa da corveia?",
+     "alternativas": [
+      "Os bispos",
+      "Os cavaleiros",
+      "Os servos",
+      "O próprio senhor"
+     ],
+     "correta": 2,
+     "explicacao": "Os servos prestavam a corveia: trabalho gratuito e obrigatório nas terras do senhor."
+    }
+   ]
+  },
+  {
+   "id": "pt-class-1",
+   "tipo": "relacao",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Frase, oração e período",
+   "variacoes": [
+    {
+     "enunciado": "Classifique cada enunciado (Coluna A) em frase, oração ou período (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Bons estudos a todos!",
+      "Os alunos chegaram cedo à escola hoje.",
+      "Precisamos entregar a atividade amanhã."
+     ],
+     "colunaB": [
+      "Período",
+      "Frase",
+      "Oração"
+     ],
+     "alternativas": [
+      "1-B, 2-C, 3-A",
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-A, 3-C"
+     ],
+     "correta": 0,
+     "explicacao": "“Bons estudos a todos!” não tem verbo: é frase. “Os alunos chegaram...” tem um verbo: oração. “Precisamos entregar...” tem dois verbos: período."
+    },
+    {
+     "enunciado": "Relacione cada classificação (Coluna A) com o enunciado correspondente (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Frase",
+      "Oração",
+      "Período"
+     ],
+     "colunaB": [
+      "Os alunos chegaram cedo à escola hoje.",
+      "Precisamos entregar a atividade amanhã.",
+      "Bons estudos a todos!"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 2,
+     "explicacao": "Frase: “Bons estudos a todos!” (sem verbo). Oração: “Os alunos chegaram...” (um verbo). Período: “Precisamos entregar...” (dois verbos)."
+    },
+    {
+     "enunciado": "Classifique cada enunciado (Coluna A) em frase, oração ou período (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Que alegria!",
+      "Eu estudei a lição.",
+      "Eu estudei a lição e fiz a atividade."
+     ],
+     "colunaB": [
+      "Período",
+      "Oração",
+      "Frase"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-B, 3-A",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B"
+     ],
+     "correta": 1,
+     "explicacao": "“Que alegria!” não tem verbo: frase. “Eu estudei a lição.” tem um verbo: oração. “Eu estudei... e fiz...” tem dois verbos: período."
+    }
+   ]
+  },
+  {
+   "id": "pt-class-2",
+   "tipo": "relacao",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Frase, oração e período",
+   "variacoes": [
+    {
+     "enunciado": "Classifique cada enunciado (Coluna A) em frase, oração ou período (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Que dia maravilhoso!",
+      "Ele chutou a porta.",
+      "Coitadinho do garoto que perdeu a mãe e foi expulso da escola."
+     ],
+     "colunaB": [
+      "Oração",
+      "Período",
+      "Frase"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 2,
+     "explicacao": "“Que dia maravilhoso!” não tem verbo: frase. “Ele chutou a porta.” tem um verbo: oração. A última tem dois verbos (perdeu e foi expulso): período."
+    },
+    {
+     "enunciado": "Relacione cada classificação (Coluna A) com o enunciado correspondente (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Frase",
+      "Oração",
+      "Período"
+     ],
+     "colunaB": [
+      "Coitadinho do garoto que perdeu a mãe e foi expulso da escola.",
+      "Que dia maravilhoso!",
+      "Ele chutou a porta."
+     ],
+     "alternativas": [
+      "1-B, 2-C, 3-A",
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-A, 3-C"
+     ],
+     "correta": 0,
+     "explicacao": "Frase: “Que dia maravilhoso!”. Oração: “Ele chutou a porta.”. Período: o enunciado com dois verbos."
+    },
+    {
+     "enunciado": "Classifique cada enunciado (Coluna A) em frase, oração ou período (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Que susto!",
+      "Mariana abriu a janela.",
+      "O vento soprou forte e a porta bateu."
+     ],
+     "colunaB": [
+      "Período",
+      "Frase",
+      "Oração"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-C, 3-A",
+      "1-B, 2-A, 3-C"
+     ],
+     "correta": 2,
+     "explicacao": "“Que susto!” não tem verbo: frase. “Mariana abriu a janela.” tem um verbo: oração. A última tem dois verbos: período."
+    }
+   ]
+  },
+  {
+   "id": "pt-class-3",
+   "tipo": "relacao",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Frase, oração e período",
+   "variacoes": [
+    {
+     "enunciado": "Classifique cada enunciado (Coluna A) em frase, oração ou período (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Que medo!",
+      "O povo odeia os governantes corruptos.",
+      "Transmitirei o recado a sua namorada porque gosto de você."
+     ],
+     "colunaB": [
+      "Período",
+      "Frase",
+      "Oração"
+     ],
+     "alternativas": [
+      "1-B, 2-C, 3-A",
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-A, 3-C"
+     ],
+     "correta": 0,
+     "explicacao": "“Que medo!” é frase. “O povo odeia os governantes corruptos.” tem um verbo: oração. A última tem dois verbos (transmitirei e gosto): período."
+    },
+    {
+     "enunciado": "Relacione cada classificação (Coluna A) com o enunciado correspondente (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Frase",
+      "Oração",
+      "Período"
+     ],
+     "colunaB": [
+      "O povo odeia os governantes corruptos.",
+      "Transmitirei o recado a sua namorada porque gosto de você.",
+      "Que medo!"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 2,
+     "explicacao": "Frase: “Que medo!”. Oração: “O povo odeia...”. Período: “Transmitirei... porque gosto...”."
+    },
+    {
+     "enunciado": "Classifique cada enunciado (Coluna A) em frase, oração ou período (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Que frio!",
+      "A professora corrigiu as provas.",
+      "A professora corrigiu as provas e entregou os resultados."
+     ],
+     "colunaB": [
+      "Oração",
+      "Período",
+      "Frase"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 1,
+     "explicacao": "“Que frio!” é frase (sem verbo). A segunda tem um verbo: oração. A terceira tem dois verbos: período."
+    }
+   ]
+  },
+  {
+   "id": "pt-class-4",
+   "tipo": "relacao",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Frase, oração e período",
+   "variacoes": [
+    {
+     "enunciado": "Classifique cada enunciado (Coluna A) em frase, oração ou período (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Coragem, companheiro!",
+      "Clara passeava com as crianças no jardim.",
+      "A lanterna traduzia boa claridade, mas mesmo assim não achei o que procurava."
+     ],
+     "colunaB": [
+      "Oração",
+      "Frase",
+      "Período"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-A, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-C, 3-A"
+     ],
+     "correta": 1,
+     "explicacao": "“Coragem, companheiro!” não tem verbo: frase. “Clara passeava...” tem um verbo: oração. A última tem três verbos (traduzia, achei, procurava): período."
+    },
+    {
+     "enunciado": "Relacione cada classificação (Coluna A) com o enunciado correspondente (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Frase",
+      "Oração",
+      "Período"
+     ],
+     "colunaB": [
+      "A lanterna traduzia boa claridade, mas mesmo assim não achei o que procurava.",
+      "Coragem, companheiro!",
+      "Clara passeava com as crianças no jardim."
+     ],
+     "alternativas": [
+      "1-B, 2-C, 3-A",
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 0,
+     "explicacao": "Frase: “Coragem, companheiro!”. Oração: “Clara passeava...”. Período: “A lanterna traduzia..., mas... não achei o que procurava.”"
+    },
+    {
+     "enunciado": "Classifique cada enunciado (Coluna A) em frase, oração ou período (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Parabéns, campeão!",
+      "Os alunos organizaram a feira.",
+      "Os alunos organizaram a feira, mas choveu muito."
+     ],
+     "colunaB": [
+      "Frase",
+      "Período",
+      "Oração"
+     ],
+     "alternativas": [
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-A, 2-B, 3-C",
+      "1-A, 2-C, 3-B"
+     ],
+     "correta": 3,
+     "explicacao": "“Parabéns, campeão!” é frase. “Os alunos organizaram a feira.” tem um verbo: oração. A última tem dois verbos: período."
+    }
+   ]
+  },
+  {
+   "id": "pt-class-5",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Frase, oração e período",
+   "variacoes": [
+    {
+     "enunciado": "Qual dos enunciados abaixo é um período?",
+     "alternativas": [
+      "Que voz estranha.",
+      "Luizinho, não!",
+      "Correram para a garagem e entraram no carro.",
+      "Mano, que golaço!"
+     ],
+     "correta": 2,
+     "explicacao": "“Correram... e entraram...” tem dois verbos, então é um período. Os outros não têm verbo: são frases."
+    },
+    {
+     "enunciado": "Qual dos enunciados abaixo é um período?",
+     "alternativas": [
+      "Em vez de nadar, preferiram jogar bola.",
+      "Que voz estranha.",
+      "Luizinho, não!",
+      "Mano, que golaço!"
+     ],
+     "correta": 0,
+     "explicacao": "“Em vez de nadar, preferiram jogar bola.” tem três verbos (nadar, preferiram, jogar): é um período."
+    },
+    {
+     "enunciado": "Qual dos enunciados é uma frase, mas não é uma oração?",
+     "alternativas": [
+      "Clara passeava com as crianças no jardim.",
+      "Ele chutou a porta.",
+      "Os alunos chegaram cedo.",
+      "Mano, que golaço!"
+     ],
+     "correta": 3,
+     "explicacao": "Oração precisa de verbo. “Mano, que golaço!” não tem verbo: é uma frase (nominal)."
+    }
+   ]
+  },
+  {
+   "id": "pt-class-6",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Frase, oração e período",
+   "variacoes": [
+    {
+     "enunciado": "Classifique em frase, oração ou período: “Fui, vim e venci.”",
+     "alternativas": [
+      "Frase",
+      "Oração",
+      "Período"
+     ],
+     "correta": 2,
+     "explicacao": "Há três verbos (fui, vim e venci), então são três orações: é um período."
+    },
+    {
+     "enunciado": "Quantas orações há em “Fui, vim e venci.”?",
+     "alternativas": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correta": 2,
+     "explicacao": "Cada verbo forma uma oração: fui, vim e venci. São três orações."
+    },
+    {
+     "enunciado": "Classifique em frase, oração ou período: “Cheguei, vi e gostei.”",
+     "alternativas": [
+      "Período",
+      "Oração",
+      "Frase"
+     ],
+     "correta": 0,
+     "explicacao": "Há três verbos (cheguei, vi e gostei): é um período."
+    }
+   ]
+  },
+  {
+   "id": "pt-frase-nominal",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Frase, oração e período",
+   "variacoes": [
+    {
+     "enunciado": "A frase construída sem verbo é chamada de:",
+     "alternativas": [
+      "Frase nominal",
+      "Oração",
+      "Período composto",
+      "Período simples"
+     ],
+     "correta": 0,
+     "explicacao": "Frase sem verbo é chamada de frase nominal. Exemplos do livro: “Socorro!” e “Saudade...”."
+    },
+    {
+     "enunciado": "Qual destes enunciados é uma frase nominal?",
+     "alternativas": [
+      "A saudade é relativa.",
+      "Socorro!",
+      "Eu vou perguntar para a mamãe.",
+      "A saudade é relativa, não escolhe preferidos e invade as pessoas."
+     ],
+     "correta": 1,
+     "explicacao": "“Socorro!” não tem verbo, então é frase nominal."
+    },
+    {
+     "enunciado": "Por que “Silêncio absoluto, olhares cruzados, tensão no ar.” é uma frase nominal?",
+     "alternativas": [
+      "Porque tem três verbos",
+      "Porque tem um verbo",
+      "Porque não tem verbo",
+      "Porque é uma pergunta"
+     ],
+     "correta": 2,
+     "explicacao": "Não há verbo em nenhum trecho, por isso é uma frase nominal."
+    }
+   ]
+  },
+  {
+   "id": "pt-oracoes-verbos",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Frase, oração e período",
+   "variacoes": [
+    {
+     "enunciado": "Em “A saudade é relativa, não escolhe preferidos e invade as pessoas.”, quantas orações há?",
+     "alternativas": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correta": 2,
+     "explicacao": "Há três verbos (ser, escolher e invadir), então são três orações."
+    },
+    {
+     "enunciado": "Quantas orações há em “A saudade é relativa.”?",
+     "alternativas": [
+      "1",
+      "2",
+      "3",
+      "Nenhuma"
+     ],
+     "correta": 0,
+     "explicacao": "Há apenas um verbo (ser): um verbo é igual a uma oração."
+    },
+    {
+     "enunciado": "Como saber quantas orações há em um período?",
+     "alternativas": [
+      "Contando as vírgulas",
+      "Contando as palavras",
+      "Contando os verbos ou as locuções verbais",
+      "Contando as letras maiúsculas"
+     ],
+     "correta": 2,
+     "explicacao": "Cada verbo ou locução verbal forma uma oração."
+    }
+   ]
+  },
+  {
+   "id": "pt-periodo-simples-composto",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Frase, oração e período",
+   "variacoes": [
+    {
+     "enunciado": "O período formado por apenas uma oração é chamado de:",
+     "alternativas": [
+      "Período simples",
+      "Período composto",
+      "Frase nominal",
+      "Predicado"
+     ],
+     "correta": 0,
+     "explicacao": "Período simples tem uma oração. Período composto tem mais de uma."
+    },
+    {
+     "enunciado": "“A saudade é relativa.” é um período:",
+     "alternativas": [
+      "Composto",
+      "Simples",
+      "Nominal",
+      "Indireto"
+     ],
+     "correta": 1,
+     "explicacao": "Tem uma só oração: é um período simples."
+    },
+    {
+     "enunciado": "“A saudade é relativa, não escolhe preferidos e invade as pessoas.” é um período:",
+     "alternativas": [
+      "Simples",
+      "Nominal",
+      "Composto",
+      "Indireto"
+     ],
+     "correta": 2,
+     "explicacao": "Tem três orações: é um período composto."
+    }
+   ]
+  },
+  {
+   "id": "pt-coord-quantas",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Orações coordenadas e conjunções",
+   "variacoes": [
+    {
+     "enunciado": "Quantas orações existem em “O sinal tocou, mas os estudantes continuaram na quadra.”?",
+     "alternativas": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correta": 1,
+     "explicacao": "Há dois verbos (tocou e continuaram): são duas orações."
+    },
+    {
+     "enunciado": "Quantas orações existem em “A viagem foi demorada, por isso estavam cansados.”?",
+     "alternativas": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correta": 1,
+     "explicacao": "Há dois verbos (foi e estavam): são duas orações."
+    },
+    {
+     "enunciado": "Quantas orações existem em “Chegamos, jantamos e dormimos.”?",
+     "alternativas": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correta": 2,
+     "explicacao": "Há três verbos: são três orações."
+    }
+   ]
+  },
+  {
+   "id": "pt-coord-conjuncao",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Orações coordenadas e conjunções",
+   "variacoes": [
+    {
+     "enunciado": "Em “O sinal tocou, mas os estudantes continuaram na quadra.”, qual é a conjunção e que ideia ela expressa?",
+     "alternativas": [
+      "mas: oposição",
+      "mas: adição",
+      "mas: conclusão",
+      "mas: alternância"
+     ],
+     "correta": 0,
+     "explicacao": "“Mas” é conjunção adversativa: expressa oposição (contraste)."
+    },
+    {
+     "enunciado": "Em “Estudei bastante, por isso tirei uma boa nota.”, a conjunção “por isso” expressa:",
+     "alternativas": [
+      "Oposição",
+      "Conclusão",
+      "Adição",
+      "Alternância"
+     ],
+     "correta": 1,
+     "explicacao": "“Por isso” é conjunção conclusiva: expressa conclusão ou consequência."
+    },
+    {
+     "enunciado": "Em “Você prefere ler um livro ou assistir a um filme?”, a conjunção “ou” expressa:",
+     "alternativas": [
+      "Adição",
+      "Oposição",
+      "Alternância",
+      "Conclusão"
+     ],
+     "correta": 2,
+     "explicacao": "“Ou” é conjunção alternativa: expressa alternância (escolha entre as opções)."
+    }
+   ]
+  },
+  {
+   "id": "pt-coord-conclusao",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Orações coordenadas e conjunções",
+   "variacoes": [
+    {
+     "enunciado": "Complete com a conjunção que expressa conclusão: “Estudei bastante para a prova, ___ tirei uma boa nota.”",
+     "alternativas": [
+      "por isso",
+      "mas",
+      "ou",
+      "nem"
+     ],
+     "correta": 0,
+     "explicacao": "“Por isso” é conjunção conclusiva: a boa nota é consequência do estudo."
+    },
+    {
+     "enunciado": "Complete com a conjunção de conclusão: “Choveu muito, ___ o jogo foi adiado.”",
+     "alternativas": [
+      "mas",
+      "portanto",
+      "ou",
+      "nem"
+     ],
+     "correta": 1,
+     "explicacao": "“Portanto” é conclusiva: o adiamento é consequência da chuva."
+    },
+    {
+     "enunciado": "Complete com a conjunção de conclusão: “O aluno se esforçou, ___ foi aprovado.”",
+     "alternativas": [
+      "mas",
+      "ou",
+      "logo",
+      "nem"
+     ],
+     "correta": 2,
+     "explicacao": "“Logo” é conclusiva: a aprovação é consequência do esforço."
+    }
+   ]
+  },
+  {
+   "id": "pt-coord-alternancia",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Orações coordenadas e conjunções",
+   "variacoes": [
+    {
+     "enunciado": "Complete com a conjunção que expressa alternância: “Você prefere ler um livro ___ assistir a um filme?”",
+     "alternativas": [
+      "ou",
+      "mas",
+      "portanto",
+      "pois"
+     ],
+     "correta": 0,
+     "explicacao": "“Ou” expressa alternância: uma escolha entre duas possibilidades."
+    },
+    {
+     "enunciado": "Complete com a conjunção de alternância: “Vamos ao cinema ___ ao parque hoje?”",
+     "alternativas": [
+      "mas",
+      "ou",
+      "logo",
+      "porque"
+     ],
+     "correta": 1,
+     "explicacao": "“Ou” é conjunção alternativa."
+    },
+    {
+     "enunciado": "Qual par de conjunções expressa alternância?",
+     "alternativas": [
+      "mas... porém",
+      "logo... portanto",
+      "ora... ora",
+      "pois... porque"
+     ],
+     "correta": 2,
+     "explicacao": "“Ora... ora” é alternativa. “Mas” e “porém” são adversativas; “logo” e “portanto” são conclusivas; “pois” e “porque” são explicativas."
+    }
+   ]
+  },
+  {
+   "id": "pt-coord-tipos",
+   "tipo": "relacao",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Orações coordenadas e conjunções",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada tipo de conjunção coordenativa (Coluna A) com a ideia que ela expressa (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Aditivas",
+      "Adversativas",
+      "Alternativas"
+     ],
+     "colunaB": [
+      "oposição (mas, porém, contudo)",
+      "adição (e, nem)",
+      "alternância (ou, ora... ora)"
+     ],
+     "alternativas": [
+      "1-B, 2-A, 3-C",
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-C, 3-A"
+     ],
+     "correta": 0,
+     "explicacao": "Aditivas: adição (B). Adversativas: oposição (A). Alternativas: alternância (C)."
+    },
+    {
+     "enunciado": "Relacione cada tipo de conjunção (Coluna A) com a ideia que ela expressa (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Conclusivas",
+      "Explicativas",
+      "Aditivas"
+     ],
+     "colunaB": [
+      "explicação (pois, porque)",
+      "adição (e, nem)",
+      "conclusão (logo, portanto, por isso)"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 2,
+     "explicacao": "Conclusivas: conclusão (C). Explicativas: explicação (A). Aditivas: adição (B)."
+    },
+    {
+     "enunciado": "Relacione cada grupo de conjunções (Coluna A) com o seu tipo (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "mas, porém, contudo",
+      "ou, ora... ora",
+      "logo, portanto"
+     ],
+     "colunaB": [
+      "Alternativas",
+      "Conclusivas",
+      "Adversativas"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 2,
+     "explicacao": "Mas, porém, contudo: adversativas (C). Ou, ora... ora: alternativas (A). Logo, portanto: conclusivas (B)."
+    }
+   ]
+  },
+  {
+   "id": "pt-coord-independencia",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Orações coordenadas e conjunções",
+   "variacoes": [
+    {
+     "enunciado": "O que são orações coordenadas?",
+     "alternativas": [
+      "Orações ligadas em um período composto, mas com independência sintática",
+      "Orações que dependem uma da outra",
+      "Orações sem verbo",
+      "Orações sem sujeito"
+     ],
+     "correta": 0,
+     "explicacao": "Orações coordenadas se ligam em um período composto, mas são independentes sintaticamente."
+    },
+    {
+     "enunciado": "O período composto por orações independentes é chamado de:",
+     "alternativas": [
+      "Período simples",
+      "Período composto por coordenação",
+      "Frase nominal",
+      "Ordem indireta"
+     ],
+     "correta": 1,
+     "explicacao": "É o período composto por coordenação."
+    },
+    {
+     "enunciado": "As conjunções que ligam orações coordenadas são chamadas de:",
+     "alternativas": [
+      "Interjeições",
+      "Onomatopeias",
+      "Conjunções coordenativas",
+      "Preposições"
+     ],
+     "correta": 2,
+     "explicacao": "São as conjunções coordenativas: aditivas, adversativas, alternativas, conclusivas e explicativas."
+    }
+   ]
+  },
+  {
+   "id": "pt-nom-meia",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância nominal",
+   "variacoes": [
+    {
+     "enunciado": "Complete: “Comprei ___ dúzia de ovos.” (meio/meia)",
+     "alternativas": [
+      "meia",
+      "meio"
+     ],
+     "correta": 0,
+     "explicacao": "“Meia” concorda com o substantivo feminino “dúzia”: meia dúzia."
+    },
+    {
+     "enunciado": "Complete: “Ele desistiu a ___ hora da chegada.” (meio/meia)",
+     "alternativas": [
+      "meio",
+      "meia"
+     ],
+     "correta": 1,
+     "explicacao": "“Meia” tem valor de adjetivo e concorda com “hora”: meia hora."
+    },
+    {
+     "enunciado": "Complete: “A comissão julgadora ficou ___ aflita com o atraso.” (meio/meia)",
+     "alternativas": [
+      "meia",
+      "meio"
+     ],
+     "correta": 1,
+     "explicacao": "Aqui “meio” tem valor de advérbio (um pouco) e é invariável: meio aflita."
+    }
+   ]
+  },
+  {
+   "id": "pt-nom-limpos",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância nominal",
+   "variacoes": [
+    {
+     "enunciado": "Complete: “A sala e o pátio ficaram ___.”",
+     "alternativas": [
+      "limpo",
+      "limpos",
+      "limpa"
+     ],
+     "correta": 1,
+     "explicacao": "Os substantivos têm gêneros diferentes (a sala, o pátio): em geral, o adjetivo vai para o masculino plural: limpos."
+    },
+    {
+     "enunciado": "Complete: “O treinador e as atletas se mostraram ___.”",
+     "alternativas": [
+      "animado",
+      "animadas",
+      "animados"
+     ],
+     "correta": 2,
+     "explicacao": "Adjetivo que se refere a substantivos de gêneros diferentes: em geral, concorda no masculino (animados)."
+    },
+    {
+     "enunciado": "Complete: “O pai e a filha ficaram ___ com a notícia.”",
+     "alternativas": [
+      "surpresos",
+      "surpreso",
+      "surpresas"
+     ],
+     "correta": 0,
+     "explicacao": "Gêneros diferentes (o pai, a filha): masculino plural, surpresos."
+    }
+   ]
+  },
+  {
+   "id": "pt-nom-proibida",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância nominal",
+   "variacoes": [
+    {
+     "enunciado": "Complete: “É ___ a entrada de pessoas não autorizadas.” (proibido/proibida)",
+     "alternativas": [
+      "proibido",
+      "proibida"
+     ],
+     "correta": 1,
+     "explicacao": "“Proibida” concorda com “entrada” (feminino singular): é proibida a entrada."
+    },
+    {
+     "enunciado": "Complete: “Foi ___ a entrada dos alunos no pátio.” (liberado/liberada)",
+     "alternativas": [
+      "liberada",
+      "liberado"
+     ],
+     "correta": 0,
+     "explicacao": "O particípio concorda com “entrada”: foi liberada a entrada."
+    },
+    {
+     "enunciado": "Complete: “É ___ a venda de bebidas para menores.” (proibido/proibida)",
+     "alternativas": [
+      "proibido",
+      "proibida"
+     ],
+     "correta": 1,
+     "explicacao": "“Proibida” concorda com “venda” (feminino singular)."
+    }
+   ]
+  },
+  {
+   "id": "pt-nom-mesmo-proprio",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância nominal",
+   "variacoes": [
+    {
+     "enunciado": "Complete: “Elas ___ fizeram os cartazes.”",
+     "alternativas": [
+      "mesmo",
+      "mesmos",
+      "mesmas"
+     ],
+     "correta": 2,
+     "explicacao": "“Mesmo” é pronome de reforço e varia de acordo com a pessoa a que se refere: elas mesmas."
+    },
+    {
+     "enunciado": "Complete: “O ___ morador do prédio se desculpou pelo barulho.”",
+     "alternativas": [
+      "próprio",
+      "próprios",
+      "própria"
+     ],
+     "correta": 0,
+     "explicacao": "“Próprio” é pronome de reforço e concorda com “morador”: o próprio morador."
+    },
+    {
+     "enunciado": "Complete: “As orientadoras ___ aplicarão os testes.”",
+     "alternativas": [
+      "mesmo",
+      "mesmas",
+      "mesmos"
+     ],
+     "correta": 1,
+     "explicacao": "O pronome de reforço concorda com “as orientadoras”: mesmas."
+    }
+   ]
+  },
+  {
+   "id": "pt-nom-obrigado",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância nominal",
+   "variacoes": [
+    {
+     "enunciado": "Complete: Ela sempre diz “muito ___” com um sorriso sincero.",
+     "alternativas": [
+      "obrigado",
+      "obrigada"
+     ],
+     "correta": 1,
+     "explicacao": "“Obrigado” concorda com a pessoa que fala. Quem fala é uma mulher: obrigada."
+    },
+    {
+     "enunciado": "Complete: O menino disse: “Muito ___!”",
+     "alternativas": [
+      "obrigado",
+      "obrigada"
+     ],
+     "correta": 0,
+     "explicacao": "Quem fala é um menino: obrigado."
+    },
+    {
+     "enunciado": "Complete: As amigas agradeceram: “Muito ___!”",
+     "alternativas": [
+      "obrigado",
+      "obrigada",
+      "obrigadas",
+      "obrigados"
+     ],
+     "correta": 2,
+     "explicacao": "Quem fala são as amigas (feminino plural): obrigadas."
+    }
+   ]
+  },
+  {
+   "id": "pt-nom-anexo-incluso",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância nominal",
+   "variacoes": [
+    {
+     "enunciado": "Complete: “As fotografias ___ vão testemunhar o que ele disse.”",
+     "alternativas": [
+      "anexo",
+      "anexas",
+      "anexos"
+     ],
+     "correta": 1,
+     "explicacao": "“Anexo” concorda com o substantivo a que se refere: fotografias anexas."
+    },
+    {
+     "enunciado": "Complete: “Seguem ___ os documentos pedidos.”",
+     "alternativas": [
+      "incluso",
+      "inclusa",
+      "inclusos"
+     ],
+     "correta": 2,
+     "explicacao": "“Incluso” concorda com “documentos”: inclusos."
+    },
+    {
+     "enunciado": "Complete: “Enviamos ___ a carta de apresentação.”",
+     "alternativas": [
+      "anexa",
+      "anexo",
+      "anexas"
+     ],
+     "correta": 0,
+     "explicacao": "“Anexa” concorda com “carta” (feminino singular)."
+    }
+   ]
+  },
+  {
+   "id": "pt-nom-bastante",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância nominal",
+   "variacoes": [
+    {
+     "enunciado": "Complete: “Assistimos a ___ filmes sobre a guerra.” (bastante/bastantes)",
+     "alternativas": [
+      "bastante",
+      "bastantes"
+     ],
+     "correta": 1,
+     "explicacao": "Com valor de adjetivo, “bastante” concorda com o substantivo: bastantes filmes."
+    },
+    {
+     "enunciado": "Complete: “Ficamos ___ insatisfeitos.” (bastante/bastantes)",
+     "alternativas": [
+      "bastantes",
+      "bastante"
+     ],
+     "correta": 1,
+     "explicacao": "Com valor de advérbio, “bastante” é invariável."
+    },
+    {
+     "enunciado": "Complete: “Havia ___ alunos na quadra.” (bastante/bastantes)",
+     "alternativas": [
+      "bastante",
+      "bastantes"
+     ],
+     "correta": 1,
+     "explicacao": "“Bastantes” concorda com “alunos”, pois tem valor de adjetivo."
+    }
+   ]
+  },
+  {
+   "id": "pt-nom-adjetivo-substantivos",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância nominal",
+   "variacoes": [
+    {
+     "enunciado": "Em “batata-doce e grão-de-bico brasileiros”, por que “brasileiros” está no plural?",
+     "alternativas": [
+      "Porque concorda com os dois substantivos",
+      "Porque concorda só com batata-doce",
+      "Porque é um verbo",
+      "Porque é um substantivo"
+     ],
+     "correta": 0,
+     "explicacao": "Adjetivo posposto a dois ou mais substantivos concorda com o mais próximo ou vai para o plural. Aqui ele se refere aos dois."
+    },
+    {
+     "enunciado": "Em “Sentia imensa alegria e prazer”, o adjetivo anteposto “imensa” concorda com:",
+     "alternativas": [
+      "O substantivo mais próximo (alegria)",
+      "O último substantivo (prazer)",
+      "O verbo",
+      "Nenhum termo"
+     ],
+     "correta": 0,
+     "explicacao": "Adjetivo anteposto a dois ou mais substantivos geralmente concorda com o mais próximo."
+    },
+    {
+     "enunciado": "Quando um adjetivo se refere a substantivos de gêneros diferentes, em geral a concordância se faz:",
+     "alternativas": [
+      "No feminino",
+      "No masculino",
+      "Só no singular",
+      "Não se faz"
+     ],
+     "correta": 1,
+     "explicacao": "Em geral, a concordância se faz no masculino, como em “O treinador e as atletas se mostraram animados”."
+    }
+   ]
+  },
+  {
+   "id": "pt-nom-participio",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância nominal",
+   "variacoes": [
+    {
+     "enunciado": "Complete: “___ as provas, os alunos foram dispensados.” (Feito/Feitas)",
+     "alternativas": [
+      "Feito",
+      "Feitas"
+     ],
+     "correta": 1,
+     "explicacao": "O particípio concorda com “as provas”: feitas."
+    },
+    {
+     "enunciado": "Complete: “___ os documentos, ele sentiu-se aliviado.” (Restituído/Restituídos)",
+     "alternativas": [
+      "Restituído",
+      "Restituídos"
+     ],
+     "correta": 1,
+     "explicacao": "O particípio concorda com “os documentos”: restituídos."
+    },
+    {
+     "enunciado": "Quando não é usado na formação dos tempos compostos, o verbo no particípio flexiona como:",
+     "alternativas": [
+      "Adjetivo",
+      "Advérbio",
+      "Preposição",
+      "Conjunção"
+     ],
+     "correta": 0,
+     "explicacao": "Nesse caso, o particípio flexiona como adjetivo."
+    }
+   ]
+  },
+  {
+   "id": "pt-verbal-ficaram",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância verbal",
+   "variacoes": [
+    {
+     "enunciado": "Os livros de Português ___ sobre a mesa. Escolha a forma verbal e a justificativa.",
+     "alternativas": [
+      "ficaram, pois o sujeito “os livros” está no plural",
+      "ficou, pois o sujeito está no singular",
+      "ficaram, pois “mesa” está no plural",
+      "ficou, pois o verbo sempre fica no singular"
+     ],
+     "correta": 0,
+     "explicacao": "O verbo concorda com o sujeito. “Os livros” é plural: ficaram."
+    },
+    {
+     "enunciado": "As canetas ___ na gaveta. Escolha a forma verbal e a justificativa.",
+     "alternativas": [
+      "ficou, pois “gaveta” está no singular",
+      "ficaram, pois o sujeito “as canetas” está no plural",
+      "ficou, pois o verbo não varia",
+      "ficaram, pois “gaveta” é o sujeito"
+     ],
+     "correta": 1,
+     "explicacao": "O sujeito “as canetas” é plural, então o verbo vai para o plural: ficaram."
+    },
+    {
+     "enunciado": "O caderno e a mochila ___ na sala. Escolha a forma verbal e a justificativa.",
+     "alternativas": [
+      "ficou, pois “sala” está no singular",
+      "ficou, pois “caderno” está no singular",
+      "ficaram, pois o sujeito composto vem antes do verbo",
+      "ficaram, pois “sala” é o sujeito"
+     ],
+     "correta": 2,
+     "explicacao": "Sujeito composto antes do verbo: o verbo vai para o plural."
+    }
+   ]
+  },
+  {
+   "id": "pt-verbal-turma",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância verbal",
+   "variacoes": [
+    {
+     "enunciado": "A turma do 6º ano ___ da gincana. Escolha a forma verbal e a justificativa.",
+     "alternativas": [
+      "participou, pois “a turma” está no singular",
+      "participaram, pois “a turma” está no plural",
+      "participaram, pois “gincana” está no plural",
+      "participou, pois o verbo não varia"
+     ],
+     "correta": 0,
+     "explicacao": "O sujeito “a turma” está no singular, então o verbo fica no singular: participou."
+    },
+    {
+     "enunciado": "A equipe de futebol ___ vencedora do torneio. Escolha a forma verbal e a justificativa.",
+     "alternativas": [
+      "foram, pois “futebol” está no plural",
+      "foi, pois o núcleo do sujeito, “equipe”, está no singular",
+      "foram, pois “torneio” é o sujeito",
+      "foi, pois o verbo não varia"
+     ],
+     "correta": 1,
+     "explicacao": "O núcleo do sujeito é “equipe” (singular): foi."
+    },
+    {
+     "enunciado": "O grupo de alunos ___ ao museu. Escolha a forma verbal e a justificativa.",
+     "alternativas": [
+      "foram, pois “alunos” está no plural",
+      "foram, pois “museu” está no plural",
+      "foi, pois o núcleo do sujeito, “grupo”, está no singular",
+      "foi, pois o verbo não varia"
+     ],
+     "correta": 2,
+     "explicacao": "O núcleo do sujeito é “grupo” (singular): foi."
+    }
+   ]
+  },
+  {
+   "id": "pt-verbal-faz-tempo",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância verbal",
+   "variacoes": [
+    {
+     "enunciado": "Complete: “___ dois meses que começamos este bimestre.” (Faz/Fazem)",
+     "alternativas": [
+      "Faz",
+      "Fazem"
+     ],
+     "correta": 0,
+     "explicacao": "O verbo fazer, indicando tempo decorrido, não tem sujeito e fica no singular: faz dois meses."
+    },
+    {
+     "enunciado": "Complete: “___ três dias que não chove.” (Faz/Fazem)",
+     "alternativas": [
+      "Fazem",
+      "Faz"
+     ],
+     "correta": 1,
+     "explicacao": "Indicando tempo decorrido, o verbo fazer fica no singular: faz três dias."
+    },
+    {
+     "enunciado": "Complete: “___ cinco anos que moramos aqui.” (Faz/Fazem)",
+     "alternativas": [
+      "Faz",
+      "Fazem"
+     ],
+     "correta": 0,
+     "explicacao": "O verbo fazer, indicando tempo, fica no singular: faz cinco anos."
+    }
+   ]
+  },
+  {
+   "id": "pt-verbal-fizemos",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância verbal",
+   "variacoes": [
+    {
+     "enunciado": "Eu e meu colega ___ o trabalho juntos. Escolha a forma verbal e a justificativa.",
+     "alternativas": [
+      "fiz, pois “eu” está no singular",
+      "fizemos, pois o sujeito é “eu e meu colega” (plural)",
+      "fiz, pois “colega” está no singular",
+      "fizeram, pois “colega” é o sujeito"
+     ],
+     "correta": 1,
+     "explicacao": "O sujeito composto “eu e meu colega” tem a 1ª pessoa, então o verbo vai para a 1ª pessoa do plural: fizemos."
+    },
+    {
+     "enunciado": "Eu e meus amigos ___ a tarefa. Escolha a forma verbal.",
+     "alternativas": [
+      "fiz",
+      "fizeram",
+      "fizemos",
+      "fizeste"
+     ],
+     "correta": 2,
+     "explicacao": "O sujeito inclui “eu”: o verbo vai para a 1ª pessoa do plural, fizemos."
+    },
+    {
+     "enunciado": "Complete: “___ Magrí e eu com toda a coragem que tínhamos.” (Agiram/Agimos)",
+     "alternativas": [
+      "Agiram",
+      "Agimos"
+     ],
+     "correta": 1,
+     "explicacao": "Um dos núcleos do sujeito é a 1ª pessoa (eu), o que leva o verbo para a 1ª pessoa do plural: agimos."
+    }
+   ]
+  },
+  {
+   "id": "pt-verbal-composto-anteposto",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância verbal",
+   "variacoes": [
+    {
+     "enunciado": "Complete: “Miguel e Crânio ___ uma pista importante.” (descobriu/descobriram)",
+     "alternativas": [
+      "descobriu",
+      "descobriram"
+     ],
+     "correta": 1,
+     "explicacao": "Sujeito composto anteposto ao verbo: o verbo vai para o plural."
+    },
+    {
+     "enunciado": "Complete: “A professora e o diretor ___ a escola.” (visitou/visitaram)",
+     "alternativas": [
+      "visitaram",
+      "visitou"
+     ],
+     "correta": 0,
+     "explicacao": "Sujeito composto antes do verbo: plural."
+    },
+    {
+     "enunciado": "Se a oração tem sujeito composto anteposto ao verbo, o verbo vai para:",
+     "alternativas": [
+      "O singular",
+      "O plural",
+      "O infinitivo",
+      "O gerúndio"
+     ],
+     "correta": 1,
+     "explicacao": "Sujeito composto anteposto: verbo no plural."
+    }
+   ]
+  },
+  {
+   "id": "pt-verbal-composto-posposto",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância verbal",
+   "variacoes": [
+    {
+     "enunciado": "Em “Revelou-se o esconderijo e a identidade do vilão”, por que o verbo está no singular?",
+     "alternativas": [
+      "Porque o sujeito composto vem depois do verbo, que pode concordar com o núcleo mais próximo",
+      "Porque o sujeito é simples",
+      "Porque o sujeito está oculto",
+      "Porque o verbo é impessoal"
+     ],
+     "correta": 0,
+     "explicacao": "Se o sujeito composto vem posposto ao verbo, este pode ir para o plural ou concordar com o núcleo mais próximo."
+    },
+    {
+     "enunciado": "Em “Agimos Magrí e eu com toda a coragem”, por que o verbo está na 1ª pessoa do plural?",
+     "alternativas": [
+      "Porque “Magrí” é plural",
+      "Porque um dos núcleos do sujeito é a 1ª pessoa (eu)",
+      "Porque “coragem” é o sujeito",
+      "Porque o verbo é irregular"
+     ],
+     "correta": 1,
+     "explicacao": "Um dos núcleos do sujeito é a 1ª pessoa, o que leva o verbo para a 1ª pessoa do plural."
+    },
+    {
+     "enunciado": "Quando o sujeito composto vem depois do verbo, este pode:",
+     "alternativas": [
+      "Ficar sempre no singular",
+      "Ficar sempre no plural",
+      "Ir para o plural ou concordar com o núcleo mais próximo",
+      "Não concordar com nada"
+     ],
+     "correta": 2,
+     "explicacao": "Com sujeito composto posposto, o verbo pode ir para o plural ou concordar com o núcleo mais próximo."
+    }
+   ]
+  },
+  {
+   "id": "pt-sujeito-predicado",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Sujeito e predicado",
+   "variacoes": [
+    {
+     "enunciado": "Em “Muita gente da minha idade sente saudades da infância.”, qual é o sujeito?",
+     "alternativas": [
+      "Muita gente da minha idade",
+      "sente saudades da infância",
+      "saudades da infância",
+      "da infância"
+     ],
+     "correta": 0,
+     "explicacao": "Sujeito é aquele sobre o qual se declara algo: “muita gente da minha idade”."
+    },
+    {
+     "enunciado": "Em “Muita gente da minha idade sente saudades da infância.”, qual é o predicado?",
+     "alternativas": [
+      "Muita gente",
+      "sente saudades da infância",
+      "da minha idade",
+      "Muita"
+     ],
+     "correta": 1,
+     "explicacao": "Predicado é aquilo que se declara sobre o sujeito: “sente saudades da infância”."
+    },
+    {
+     "enunciado": "O que é o sujeito de uma oração?",
+     "alternativas": [
+      "Aquilo que é declarado sobre o termo principal",
+      "A palavra com mais letras",
+      "Aquele (pessoa ou coisa) sobre o qual se declara algo",
+      "O último termo da frase"
+     ],
+     "correta": 2,
+     "explicacao": "Sujeito é a pessoa ou coisa sobre a qual se declara algo. Predicado é o que se declara sobre ele."
+    }
+   ]
+  },
+  {
+   "id": "pt-ordem-direta-indireta",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Sujeito e predicado",
+   "variacoes": [
+    {
+     "enunciado": "“Bateu forte no peito uma saudade da infância vivida no interior.” está em qual ordem?",
+     "alternativas": [
+      "Indireta",
+      "Direta",
+      "Nominal",
+      "Composta"
+     ],
+     "correta": 0,
+     "explicacao": "O sujeito (“uma saudade...”) vem depois do predicado (“Bateu forte no peito”): ordem indireta."
+    },
+    {
+     "enunciado": "Na ordem direta, o sujeito vem:",
+     "alternativas": [
+      "Depois do predicado",
+      "Antes do predicado",
+      "Dentro do verbo",
+      "Sem predicado"
+     ],
+     "correta": 1,
+     "explicacao": "Na ordem direta, o sujeito vem antes do predicado. É a mais comum na língua portuguesa."
+    },
+    {
+     "enunciado": "Qual frase está na ordem indireta?",
+     "alternativas": [
+      "O navio chegou ao porto.",
+      "Muita gente sente saudades.",
+      "Chegou ao porto o navio.",
+      "A saudade é relativa."
+     ],
+     "correta": 2,
+     "explicacao": "Em “Chegou ao porto o navio”, o sujeito (“o navio”) vem depois do predicado: ordem indireta."
+    }
+   ]
+  },
+  {
+   "id": "pt-sujeito-predicado-relacao",
+   "tipo": "relacao",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Sujeito e predicado",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada termo (Coluna A) com a sua definição (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Sujeito",
+      "Predicado",
+      "Ordem indireta"
+     ],
+     "colunaB": [
+      "quando o sujeito vem depois do predicado ou intercalado nele",
+      "aquele (pessoa ou coisa) sobre o qual se declara algo",
+      "aquilo que é declarado sobre o sujeito"
+     ],
+     "alternativas": [
+      "1-B, 2-C, 3-A",
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-A, 3-C"
+     ],
+     "correta": 0,
+     "explicacao": "Sujeito: aquele sobre o qual se declara algo (B). Predicado: o que se declara sobre o sujeito (C). Ordem indireta: sujeito depois do predicado ou intercalado (A)."
+    },
+    {
+     "enunciado": "Relacione cada descrição (Coluna A) com o termo correspondente (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Sujeito antes do predicado",
+      "Sujeito depois do predicado ou intercalado",
+      "Declaração feita sobre o sujeito"
+     ],
+     "colunaB": [
+      "Predicado",
+      "Ordem direta",
+      "Ordem indireta"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-C, 3-A",
+      "1-B, 2-A, 3-C"
+     ],
+     "correta": 2,
+     "explicacao": "Sujeito antes do predicado: ordem direta (B). Sujeito depois: ordem indireta (C). Declaração sobre o sujeito: predicado (A)."
+    },
+    {
+     "enunciado": "Relacione cada termo (Coluna A) com a sua definição (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Ordem direta",
+      "Ordem indireta",
+      "Predicado"
+     ],
+     "colunaB": [
+      "o que é declarado sobre o sujeito",
+      "o sujeito vem antes do predicado",
+      "o sujeito vem depois do predicado ou intercalado"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-C, 3-A",
+      "1-B, 2-A, 3-C"
+     ],
+     "correta": 2,
+     "explicacao": "Ordem direta: sujeito antes (B). Ordem indireta: sujeito depois ou intercalado (C). Predicado: o que se declara sobre o sujeito (A)."
+    }
+   ]
+  },
+  {
+   "id": "pt-hq-tira",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "História em quadrinhos",
+   "variacoes": [
+    {
+     "enunciado": "O que é uma tira (ou tirinha)?",
+     "alternativas": [
+      "Uma história em quadrinhos mais curta, geralmente com três ou quatro quadros",
+      "Um texto sem imagens",
+      "Um poema em versos",
+      "Uma notícia de jornal"
+     ],
+     "correta": 0,
+     "explicacao": "Tira ou tirinha é uma história em quadrinhos mais curta, geralmente com três ou quatro quadros."
+    },
+    {
+     "enunciado": "Nas tiras, o que costuma mudar o curso dos acontecimentos?",
+     "alternativas": [
+      "Uma explicação longa",
+      "Um fato inesperado, um elemento-surpresa",
+      "Uma legenda de seis linhas",
+      "A ausência de personagens"
+     ],
+     "correta": 1,
+     "explicacao": "Nas tiras, as narrativas são breves e um fato inesperado (elemento-surpresa) muda o curso dos acontecimentos."
+    },
+    {
+     "enunciado": "Como são chamados os quadros de uma história em quadrinhos?",
+     "alternativas": [
+      "Legendas",
+      "Onomatopeias",
+      "Quadrinhos",
+      "Interjeições"
+     ],
+     "correta": 2,
+     "explicacao": "Os quadros, também chamados de quadrinhos, em sequência compõem a ação da história."
+    }
+   ]
+  },
+  {
+   "id": "pt-hq-recursos",
+   "tipo": "relacao",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "História em quadrinhos",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada recurso das histórias em quadrinhos (Coluna A) com a sua descrição (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Legenda",
+      "Onomatopeia",
+      "Interjeição"
+     ],
+     "colunaB": [
+      "expressão que representa um som, como crash ou bum",
+      "expressão de emoção, como Viva! ou Ai!",
+      "texto que corresponde à voz do narrador"
+     ],
+     "alternativas": [
+      "1-C, 2-A, 3-B",
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 0,
+     "explicacao": "Legenda: voz do narrador (C). Onomatopeia: representa um som (A). Interjeição: expressa emoção (B)."
+    },
+    {
+     "enunciado": "Relacione cada descrição (Coluna A) com o recurso das histórias em quadrinhos (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Representa um som, como crash ou bum",
+      "Expressa uma emoção, como Ai!",
+      "Corresponde à voz do narrador"
+     ],
+     "colunaB": [
+      "Legenda",
+      "Interjeição",
+      "Onomatopeia"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-B, 3-A",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B"
+     ],
+     "correta": 1,
+     "explicacao": "Som: onomatopeia (C). Emoção: interjeição (B). Narrador: legenda (A)."
+    },
+    {
+     "enunciado": "Relacione cada exemplo (Coluna A) com o recurso correspondente (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Crash",
+      "Viva!",
+      "Texto do narrador na parte de cima do quadro"
+     ],
+     "colunaB": [
+      "Interjeição",
+      "Legenda",
+      "Onomatopeia"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 2,
+     "explicacao": "Crash: onomatopeia (C). Viva!: interjeição (A). Texto do narrador: legenda (B)."
+    }
+   ]
+  },
+  {
+   "id": "pt-hq-personagens",
+   "tipo": "relacao",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "História em quadrinhos",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada termo (Coluna A) com a sua descrição (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Protagonista",
+      "Personagens secundários (coadjuvantes)",
+      "Tirinha"
+     ],
+     "colunaB": [
+      "desempenham um papel secundário ou auxiliar",
+      "personagem principal da narrativa",
+      "história em quadrinhos mais curta, de três ou quatro quadros"
+     ],
+     "alternativas": [
+      "1-B, 2-A, 3-C",
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-C, 3-A"
+     ],
+     "correta": 0,
+     "explicacao": "Protagonista: personagem principal (B). Secundários: papel auxiliar (A). Tirinha: HQ curta, de três ou quatro quadros (C)."
+    },
+    {
+     "enunciado": "Relacione cada descrição (Coluna A) com o termo correspondente (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Personagem principal",
+      "Papel secundário ou auxiliar",
+      "HQ curta, de três ou quatro quadros"
+     ],
+     "colunaB": [
+      "Tirinha",
+      "Protagonista",
+      "Personagem coadjuvante"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 1,
+     "explicacao": "Personagem principal: protagonista (B). Papel auxiliar: coadjuvante (C). HQ curta: tirinha (A)."
+    },
+    {
+     "enunciado": "Relacione cada exemplo (Coluna A) com o termo correspondente (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Mônica, na HQ Turma da Mônica",
+      "Os demais personagens da história",
+      "História de três ou quatro quadros, com elemento-surpresa"
+     ],
+     "colunaB": [
+      "Tira",
+      "Coadjuvantes",
+      "Protagonista"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A",
+      "1-C, 2-A, 3-B"
+     ],
+     "correta": 2,
+     "explicacao": "Mônica é a protagonista (C). Os demais personagens são coadjuvantes (B). A história curta com elemento-surpresa é a tira (A)."
+    }
+   ]
+  },
+  {
+   "id": "pt-hq-recursos-graficos",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "História em quadrinhos",
+   "variacoes": [
+    {
+     "enunciado": "Para que servem traços, nuvens e linhas nas histórias em quadrinhos?",
+     "alternativas": [
+      "Para representar movimento ou alguma condição dos personagens",
+      "Para trocar o nome do personagem",
+      "Para indicar a data da publicação",
+      "Para separar os parágrafos"
+     ],
+     "correta": 0,
+     "explicacao": "Os recursos gráficos representam movimento ou alguma condição dos personagens."
+    },
+    {
+     "enunciado": "No texto 2, o autor Will Leite usa nuvens de fumaça para indicar:",
+     "alternativas": [
+      "A tristeza do personagem",
+      "O movimento do carro",
+      "O som de uma explosão",
+      "A hora do dia"
+     ],
+     "correta": 1,
+     "explicacao": "As nuvens de fumaça indicam o movimento do carro no último quadrinho."
+    },
+    {
+     "enunciado": "No texto 1, Laerte usa a poeira que o pônei levanta para reforçar:",
+     "alternativas": [
+      "O nome do autor",
+      "A legenda",
+      "O movimento do pônei",
+      "A onomatopeia"
+     ],
+     "correta": 2,
+     "explicacao": "A poeira reforça o movimento do pônei enquanto ele galopa."
+    }
+   ]
+  },
+  {
+   "id": "pt-pronome-resume",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância verbal",
+   "variacoes": [
+    {
+     "enunciado": "Em \"Mensagens, bilhetes secretos, nada fazia sentido no início\", por que o verbo \"fazia\" está no singular?",
+     "alternativas": [
+      "Porque o sujeito composto é resumido pelo pronome \"nada\", e o verbo concorda com ele",
+      "Porque \"mensagens\" está no singular",
+      "Porque o verbo sempre fica no singular",
+      "Porque \"bilhetes secretos\" é o sujeito"
+     ],
+     "correta": 0,
+     "explicacao": "Quando o sujeito composto é resumido por um pronome como tudo, nada, ninguém ou isso, o verbo concorda com o pronome e fica no singular."
+    },
+    {
+     "enunciado": "Quando o sujeito composto é resumido por um pronome como tudo, nada ou ninguém, o verbo:",
+     "alternativas": [
+      "Vai sempre para o plural",
+      "Concorda com o pronome e fica no singular",
+      "Concorda com o primeiro núcleo",
+      "Fica sempre no passado"
+     ],
+     "correta": 1,
+     "explicacao": "O verbo concorda com o pronome que resume o sujeito e fica no singular."
+    },
+    {
+     "enunciado": "Qual frase está de acordo com a norma-padrão?",
+     "alternativas": [
+      "Livros, cadernos, canetas, tudo ficaram sobre a mesa",
+      "Livros, cadernos, canetas, tudo ficamos sobre a mesa",
+      "Livros, cadernos, canetas, tudo ficou sobre a mesa",
+      "Livros, cadernos, canetas, tudo ficastes sobre a mesa"
+     ],
+     "correta": 2,
+     "explicacao": "O pronome \"tudo\" resume o sujeito composto, então o verbo fica no singular: \"tudo ficou\"."
+    }
+   ]
+  },
+  {
+   "id": "pt-sinonimos-gradacao",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância verbal",
+   "variacoes": [
+    {
+     "enunciado": "Em \"Coragem, ousadia, determinação impulsionava os Karas\", com qual núcleo o verbo concorda?",
+     "alternativas": [
+      "Com o mais próximo, \"determinação\"",
+      "Com \"coragem\", o primeiro",
+      "Com \"Karas\"",
+      "Com \"ousadia\", o do meio"
+     ],
+     "correta": 0,
+     "explicacao": "Os núcleos são quase sinônimos e formam uma gradação, então o verbo pode concordar com o mais próximo."
+    },
+    {
+     "enunciado": "Quando os núcleos do sujeito composto são sinônimos (ou quase) ou formam uma gradação, o verbo pode concordar com:",
+     "alternativas": [
+      "Apenas o primeiro núcleo",
+      "O núcleo mais próximo",
+      "Somente o objeto da frase",
+      "O último termo da frase, sempre no plural"
+     ],
+     "correta": 1,
+     "explicacao": "Nesse caso, o verbo pode concordar com o núcleo mais próximo."
+    },
+    {
+     "enunciado": "Por que \"impulsionava\" pode ficar no singular em \"Coragem, ousadia, determinação impulsionava os Karas\"?",
+     "alternativas": [
+      "Porque o sujeito é simples",
+      "Porque \"Karas\" é o sujeito",
+      "Porque os núcleos formam uma gradação e o verbo concorda com o mais próximo",
+      "Porque o verbo está no infinitivo"
+     ],
+     "correta": 2,
+     "explicacao": "Coragem, ousadia e determinação formam uma gradação, e o verbo concorda com o núcleo mais próximo."
+    }
+   ]
+  },
+  {
+   "id": "pt-ou-nem",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância verbal",
+   "variacoes": [
+    {
+     "enunciado": "Em \"Nem Calu nem Chumbinho entenderam o plano à primeira vista\", por que o verbo está no plural?",
+     "alternativas": [
+      "Porque o fato se refere a todos os sujeitos (nenhum dos dois entendeu)",
+      "Porque o fato se refere a apenas um deles",
+      "Porque \"nem\" exige singular",
+      "Porque o sujeito é simples"
+     ],
+     "correta": 0,
+     "explicacao": "Com ou ou nem, o verbo vai para o plural quando o fato se refere a todos os sujeitos."
+    },
+    {
+     "enunciado": "Em \"No momento decisivo, Miguel ou Magrí acionará o alarme\", por que o verbo está no singular?",
+     "alternativas": [
+      "Porque os dois acionarão juntos",
+      "Porque apenas um deles acionará o alarme",
+      "Porque \"ou\" sempre exige plural",
+      "Porque o sujeito está oculto"
+     ],
+     "correta": 1,
+     "explicacao": "Quando o fato se refere a apenas um dos sujeitos, o verbo fica no singular."
+    },
+    {
+     "enunciado": "Quando os núcleos do sujeito composto estão ligados por ou ou nem, o verbo geralmente vai para o plural quando:",
+     "alternativas": [
+      "O fato se refere a apenas um deles",
+      "O sujeito vem depois do verbo",
+      "O fato expresso se refere a todos os sujeitos",
+      "Há três ou mais sujeitos"
+     ],
+     "correta": 2,
+     "explicacao": "Plural quando o fato se refere a todos. Singular quando se refere a apenas um."
+    }
+   ]
+  },
+  {
+   "id": "pt-infinitivo",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância verbal",
+   "variacoes": [
+    {
+     "enunciado": "Em \"Investigar e desvendar era o que mais animava o grupo\", por que o verbo \"era\" está no singular?",
+     "alternativas": [
+      "Porque, quando os núcleos do sujeito composto são verbos no infinitivo, o verbo geralmente fica no singular",
+      "Porque o sujeito é \"grupo\"",
+      "Porque a palavra \"e\" liga duas orações",
+      "Porque o verbo é irregular"
+     ],
+     "correta": 0,
+     "explicacao": "Se os núcleos do sujeito composto são verbos no infinitivo, o verbo geralmente fica no singular."
+    },
+    {
+     "enunciado": "Quando os núcleos do sujeito composto são verbos no infinitivo, o verbo da oração geralmente fica:",
+     "alternativas": [
+      "No plural",
+      "No singular",
+      "Sempre no passado",
+      "Sem concordar com nada"
+     ],
+     "correta": 1,
+     "explicacao": "Geralmente fica no singular."
+    },
+    {
+     "enunciado": "Em \"Investigar e desvendar era o que mais animava o grupo\", quais são os núcleos do sujeito composto?",
+     "alternativas": [
+      "O grupo",
+      "Era e animava",
+      "Investigar e desvendar",
+      "O que"
+     ],
+     "correta": 2,
+     "explicacao": "Os núcleos são os verbos no infinitivo \"investigar\" e \"desvendar\"."
+    }
+   ]
+  },
+  {
+   "id": "pt-partitivas",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância verbal",
+   "variacoes": [
+    {
+     "enunciado": "Quando o sujeito é formado por expressão partitiva seguida de determinante no plural (como \"boa parte dos alunos\"), o verbo pode ficar:",
+     "alternativas": [
+      "No singular ou no plural",
+      "Somente no singular",
+      "Somente no plural",
+      "No infinitivo"
+     ],
+     "correta": 0,
+     "explicacao": "Com expressões partitivas seguidas de determinante no plural, o verbo pode ficar no singular ou no plural."
+    },
+    {
+     "enunciado": "Em \"Boa parte dos alunos do Colégio Elite suspeitava da verdade\", a ênfase é dada:",
+     "alternativas": [
+      "Aos indivíduos que compõem o conjunto",
+      "Ao conjunto",
+      "Ao colégio",
+      "À verdade"
+     ],
+     "correta": 1,
+     "explicacao": "Com o verbo no singular, a ênfase é dada ao conjunto."
+    },
+    {
+     "enunciado": "Em \"Boa parte dos alunos do Colégio Elite suspeitavam da verdade\", a ênfase é dada:",
+     "alternativas": [
+      "Ao conjunto",
+      "Somente à verdade",
+      "Aos indivíduos que compõem o conjunto",
+      "Ao verbo"
+     ],
+     "correta": 2,
+     "explicacao": "Com o verbo no plural, a ênfase é dada aos indivíduos que compõem o conjunto."
+    }
+   ]
+  },
+  {
+   "id": "pt-partitivas-relacao",
+   "tipo": "relacao",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância verbal",
+   "variacoes": [
+    {
+     "enunciado": "Relacione cada frase (Coluna A) com a explicação (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Boa parte dos alunos suspeitava da verdade",
+      "Boa parte dos alunos suspeitavam da verdade",
+      "Mais de um Kara enfrentou perigos"
+     ],
+     "colunaB": [
+      "ênfase aos indivíduos que compõem o conjunto",
+      "verbo no singular com o sujeito simples \"mais de um\"",
+      "ênfase ao conjunto"
+     ],
+     "alternativas": [
+      "1-C, 2-A, 3-B",
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 0,
+     "explicacao": "Verbo no singular com expressão partitiva: ênfase ao conjunto (C). Verbo no plural: ênfase aos indivíduos (A). \"Mais de um\": verbo no singular (B)."
+    },
+    {
+     "enunciado": "Relacione cada situação (Coluna A) com o verbo usado nos exemplos do livro (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Mais de um Kara ___ perigos naquela missão",
+      "Boa parte dos alunos ___ da verdade (ênfase ao conjunto)",
+      "Boa parte dos alunos ___ da verdade (ênfase aos indivíduos)"
+     ],
+     "colunaB": [
+      "enfrentou",
+      "suspeitava",
+      "suspeitavam"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-A, 2-C, 3-B"
+     ],
+     "correta": 0,
+     "explicacao": "\"Mais de um Kara enfrentou\" (A), \"boa parte dos alunos suspeitava\" com ênfase ao conjunto (B) e \"suspeitavam\" com ênfase aos indivíduos (C)."
+    },
+    {
+     "enunciado": "Relacione cada expressão (Coluna A) com a regra de concordância (Coluna B). Marque a alternativa correta.",
+     "colunaA": [
+      "Mais de um Kara",
+      "Boa parte dos alunos (ênfase aos indivíduos)",
+      "Boa parte dos alunos (ênfase ao conjunto)"
+     ],
+     "colunaB": [
+      "verbo no plural: suspeitavam",
+      "verbo no singular: suspeitava",
+      "verbo no singular: enfrentou"
+     ],
+     "alternativas": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A"
+     ],
+     "correta": 1,
+     "explicacao": "\"Mais de um Kara\": verbo no singular (C). Ênfase aos indivíduos: plural (A). Ênfase ao conjunto: singular (B)."
+    }
+   ]
+  },
+  {
+   "id": "pt-mais-de-um",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância verbal",
+   "variacoes": [
+    {
+     "enunciado": "Com o sujeito simples formado pela expressão \"mais de um\", o verbo fica:",
+     "alternativas": [
+      "No singular",
+      "No plural",
+      "No singular ou no plural, tanto faz",
+      "No infinitivo"
+     ],
+     "correta": 0,
+     "explicacao": "Com \"mais de um\", o verbo fica no singular: \"Mais de um Kara enfrentou perigos\"."
+    },
+    {
+     "enunciado": "Qual frase está de acordo com a regra de \"mais de um\"?",
+     "alternativas": [
+      "Mais de um Kara enfrentaram perigos naquela missão",
+      "Mais de um Kara enfrentou perigos naquela missão",
+      "Mais de um Kara enfrentavam perigos naquela missão",
+      "Mais de um Kara enfrentamos perigos naquela missão"
+     ],
+     "correta": 1,
+     "explicacao": "O verbo fica no singular: \"enfrentou\"."
+    },
+    {
+     "enunciado": "Por que, em \"Mais de um Kara enfrentou perigos naquela missão\", o verbo está no singular?",
+     "alternativas": [
+      "Porque o sujeito é composto",
+      "Porque \"perigos\" é o sujeito",
+      "Porque o sujeito simples \"mais de um Kara\" exige o verbo no singular",
+      "Porque o verbo está no infinitivo"
+     ],
+     "correta": 2,
+     "explicacao": "O sujeito é simples e formado pela expressão \"mais de um\", que pede verbo no singular."
+    }
+   ]
+  },
+  {
+   "id": "pt-verbo-ser",
+   "tipo": "multipla_escolha",
+   "disciplina": "Língua Portuguesa",
+   "assunto": "Concordância verbal",
+   "variacoes": [
+    {
+     "enunciado": "Em \"Nem tudo são segredos entre os Karas\", qual é o sujeito e qual é o predicativo?",
+     "alternativas": [
+      "Sujeito: tudo; predicativo: segredos",
+      "Sujeito: segredos; predicativo: tudo",
+      "Sujeito: Karas; predicativo: segredos",
+      "Sujeito: nem; predicativo: Karas"
+     ],
+     "correta": 0,
+     "explicacao": "\"Tudo\" é o sujeito e \"segredos\" é o predicativo."
+    },
+    {
+     "enunciado": "Por que o verbo ser pode ir para o plural em \"Nem tudo são segredos entre os Karas\"?",
+     "alternativas": [
+      "Porque o sujeito é plural",
+      "Para realçar o sentido do predicativo, que é um substantivo no plural",
+      "Porque o verbo ser é sempre plural",
+      "Porque há um erro na frase"
+     ],
+     "correta": 1,
+     "explicacao": "Quando o sujeito é um pronome (isto, isso, aquilo, tudo ou o) e o predicativo é um substantivo no plural, o verbo pode ir para o plural para realçar o predicativo."
+    },
+    {
+     "enunciado": "Quando o sujeito do verbo ser é um pronome (isto, isso, aquilo, tudo ou o) e o predicativo é um substantivo no plural, o verbo:",
+     "alternativas": [
+      "Nunca pode ir para o plural",
+      "Sempre vai para o plural",
+      "Pode ir para o plural, para realçar o predicativo",
+      "Fica sempre no infinitivo"
+     ],
+     "correta": 2,
+     "explicacao": "Algumas vezes o verbo vai para o plural para realçar o sentido do predicativo."
+    }
+   ]
+  }
+ ]
+}

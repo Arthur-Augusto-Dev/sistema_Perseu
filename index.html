@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2B5C8F">
+  <title>Revisão de Estudos – 6º ano</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topo">
+      <h1>Revisão de Estudos</h1>
+      <p>6º ano · Ensino Fundamental II</p>
+    </header>
+
+    <!-- TELA 1: CONFIGURAÇÃO DA RODADA -->
+    <section id="tela-config" class="cartao" aria-labelledby="titulo-config">
+      <h2 id="titulo-config" tabindex="-1">Monte sua rodada</h2>
+
+      <div class="campo">
+        <label for="sel-disciplina">Disciplina</label>
+        <select id="sel-disciplina"></select>
+      </div>
+
+      <div class="campo">
+        <label for="sel-assunto">Assunto</label>
+        <select id="sel-assunto"></select>
+      </div>
+
+      <div class="campo">
+        <label for="sel-quantidade">Quantidade de questões</label>
+        <select id="sel-quantidade">
+          <option value="5">5 questões</option>
+          <option value="10">10 questões</option>
+          <option value="todas">Todas disponíveis</option>
+        </select>
+      </div>
+
+      <fieldset class="campo modos">
+        <legend>Modo</legend>
+        <label class="opcao-modo">
+          <input type="radio" name="modo" value="treino" checked>
+          <span><strong>Treino</strong><small>Mostra na hora se acertou e explica a resposta.</small></span>
+        </label>
+        <label class="opcao-modo">
+          <input type="radio" name="modo" value="prova">
+          <span><strong>Prova</strong><small>Só mostra o resultado no final.</small></span>
+        </label>
+      </fieldset>
+
+      <p id="disponiveis" class="apoio" aria-live="polite"></p>
+      <p id="msg-erro" class="erro-carga" role="alert" hidden></p>
+
+      <button id="btn-iniciar" class="btn btn-primario" type="button" disabled>Iniciar Estudo</button>
+    </section>
+
+    <!-- TELA 2: QUIZ -->
+    <section id="tela-quiz" class="cartao" aria-labelledby="progresso-texto" hidden>
+      <div class="quiz-topo">
+        <span id="progresso-texto" tabindex="-1"></span>
+        <span id="modo-tag" class="chip"></span>
+      </div>
+      <div class="barra" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div id="barra-preenchimento"></div>
+      </div>
+
+      <div class="tags">
+        <span id="tag-disc" class="chip"></span>
+        <span id="tag-assunto" class="chip"></span>
+      </div>
+
+      <h2 id="enunciado" class="enunciado"></h2>
+      <div id="relacao"></div>
+      <div id="alternativas" class="alternativas" role="group" aria-labelledby="enunciado"></div>
+
+      <div id="feedback" class="feedback" aria-live="polite" hidden></div>
+
+      <button id="btn-proxima" class="btn btn-primario" type="button" disabled>Próxima</button>
+      <button id="btn-sair" class="btn btn-texto" type="button">Voltar ao início</button>
+    </section>
+
+    <!-- TELA 3: RESULTADO -->
+    <section id="tela-resultado" class="cartao" aria-labelledby="titulo-resultado" hidden>
+      <h2 id="titulo-resultado" tabindex="-1">Resultado</h2>
+
+      <div class="nota">
+        <span id="nota-valor">0,0</span><span class="nota-total"> / 10,0</span>
+      </div>
+      <p id="resumo-acertos" class="apoio"></p>
+
+      <div class="acoes">
+        <button id="btn-refazer" class="btn btn-primario" type="button">Refazer com Questões Reformuladas</button>
+        <label class="check">
+          <input type="checkbox" id="chk-erradas" checked>
+          Começar pelas que errei
+        </label>
+        <button id="btn-outra" class="btn btn-secundario" type="button">Escolher Outra Matéria</button>
+      </div>
+
+      <h3 class="sub">Revisão das questões</h3>
+      <ol id="lista-revisao" class="revisao"></ol>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
